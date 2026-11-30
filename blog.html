@@ -700,20 +700,6 @@
     </div>
   </footer>
 
-  <script>
-    // Scroll reveal
-    const reveals = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((e, i) => {
-        if (e.isIntersecting) {
-          setTimeout(() => { e.target.classList.remove('hidden'); e.target.classList.add('visible'); }, i * 80);
-          observer.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.1 });
-    reveals.forEach(r => { r.classList.add('hidden'); observer.observe(r); });
-  </script>
-
   <!-- Blog filter -->
   <script>
     (function () {
