@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <!-- Google Analytics 4 -->
+    <script>(function(){var l=function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-QDSPBB7S9J";document.head.appendChild(s);};var i=window.requestIdleCallback||function(cb){return setTimeout(cb,300);};var g=function(){i(l,{timeout:1500});};if(document.readyState==="complete"){g();}else{window.addEventListener("load",g);}})();</script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+      gtag('set', 'ads_data_redaction', true);
+      gtag('js', new Date());
+      var gaKeep = new URLSearchParams(); new URLSearchParams(location.search).forEach(function (v, k) { if (k.indexOf('utm_') === 0) gaKeep.append(k, v); });
+      gtag('config', 'G-QDSPBB7S9J', { page_location: location.origin + location.pathname + (gaKeep.toString() ? '?' + gaKeep.toString() : ''), page_referrer: document.referrer.split(/[?#]/)[0], allow_google_signals: false, allow_ad_personalization_signals: false });
+    </script>
+  <meta charset="UTF-8" />
+  <script>if(location.protocol.indexOf("http")===0&&/\/index\.html$/i.test(location.pathname))location.replace(location.pathname.slice(0,-10)+location.search+location.hash);</script>
+  <link rel="preload" href="/fonts/PlusJakartaSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Budget Workbook — Free Lite Monthly Budget Spreadsheet</title>
+  <meta name="description" content="Free Lite version of the Ultimate Budget Workbook for Excel and Google Sheets — Control Panel, January–December monthly budget tabs, Read Me, and Formatting Instructions." />
+  <meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://builtbyjoshstudio.com/free/budget-workbook-lite.html" />
+
+  <!-- Open Graph -->
+  <link rel="alternate" type="application/rss+xml" title="The Studio Blog — Built by Josh Studio" href="https://builtbyjoshstudio.com/feed.xml" />
+  <meta property="og:title" content="Budget Workbook — Free Lite Monthly Budget Spreadsheet" />
+  <meta property="og:description" content="Free Lite version of the Ultimate Budget Workbook for Excel and Google Sheets — Control Panel, January–December monthly budget tabs, Read Me, and Formatting Instructions." />
+  <meta property="og:type" content="product" />
+  <meta property="og:url" content="https://builtbyjoshstudio.com/free/budget-workbook-lite.html" />
+  <meta property="og:site_name" content="Built by Josh Studio" />
+  <meta property="og:image" content="https://builtbyjoshstudio.com/images/og/budget-workbook-lite.webp" />
+  <meta property="og:image:alt" content="Budget Workbook — Free Lite Monthly Budget Spreadsheet" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="900" />
+  <meta name="twitter:image" content="https://builtbyjoshstudio.com/images/og/budget-workbook-lite.webp" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Budget Workbook — Free Lite Monthly Budget Spreadsheet" />
+  <meta name="twitter:description" content="Free Lite version of the Ultimate Budget Workbook for Excel and Google Sheets — Control Panel, January–December monthly budget tabs, Read Me, and Formatting Instructions." />
+
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/layouts.css" />
+  <link rel="stylesheet" href="/css/gallery.css" />
+  <link rel="stylesheet" href="/css/checkout.css" />
+
+  <!-- Checkout wiring: central URL config + button wiring (Lemon Squeezy $0 direct checkout) -->
+  <script src="/js/checkout-config.js" defer></script>
+  <script src="/js/checkout.js" defer></script>
+
+  <link rel="stylesheet" href="/css/mobile-nav.css" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://builtbyjoshstudio.com/#organization",
+      "name": "Built by Josh Studio LLC",
+      "legalName": "Built by Josh Studio LLC",
+      "alternateName": [
+        "BBJ Studio",
+        "Built by Josh Studio"
+      ],
+      "url": "https://builtbyjoshstudio.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://builtbyjoshstudio.com/images/logo/logo.webp",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://builtbyjoshstudio.com/images/logo/logo.webp",
+      "description": "Built by Josh Studio LLC is a Kansas-based independent creative studio that publishes original zodiac digital art under its own name and Notion OS templates, Excel and Google Sheets workbooks, and local-first Windows apps under the Tynkr Tools & Co brand.",
+      "foundingDate": "2025",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "KS",
+        "addressCountry": "US"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Kansas Business ID",
+          "value": "10076138"
+        }
+      ],
+      "founder": {
+        "@id": "https://builtbyjoshstudio.com/about.html#josh"
+      },
+      "email": "mailto:support@builtbyjoshstudio.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "support@builtbyjoshstudio.com",
+        "contactType": "customer support",
+        "areaServed": "Worldwide",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://linktr.ee/builtbyjoshstudio",
+        "https://tynkrtoolsco.substack.com/",
+        "https://www.youtube.com/@TalesofInkShadowsStudio",
+        "https://www.youtube.com/@joshandjordanskitchen",
+        "https://tynkrtoolsandco.etsy.com",
+        "https://www.etsy.com/shop/BuiltByJoshStudio",
+        "https://www.redbubble.com/people/BBJStudio/shop",
+        "https://builtbyjoshstudio.lemonsqueezy.com/",
+        "https://www.amazon.com/dp/B0H3826V21"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://builtbyjoshstudio.com/#website",
+      "name": "Built by Josh Studio",
+      "url": "https://builtbyjoshstudio.com/",
+      "description": "Notion OS templates, Excel and Google Sheets workbooks, guided print planners, zodiac digital art collections, and local-first tools from Built by Josh Studio LLC.",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://builtbyjoshstudio.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://builtbyjoshstudio.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free",
+          "item": "https://builtbyjoshstudio.com/free/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Budget Workbook — Lite",
+          "item": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html#webpage",
+      "url": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html",
+      "name": "Budget Workbook — Free Lite Monthly Budget Spreadsheet",
+      "description": "Free Lite version of the Ultimate Budget Workbook for Excel and Google Sheets — Control Panel, January–December monthly budget tabs, Read Me, and Formatting Instructions.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://builtbyjoshstudio.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html#product"
+      },
+      "primaryImageOfPage": "https://builtbyjoshstudio.com/images/products/budget-workbook-lite.webp"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html#product",
+      "sku": "tynkr-budget-workbook-lite",
+      "name": "Budget Workbook — Lite",
+      "description": "Free Lite version of the Ultimate Budget Workbook for Excel and Google Sheets — Control Panel, January–December monthly budget tabs, Read Me, and Formatting Instructions.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Tynkr Tools & Co"
+      },
+      "manufacturer": {
+        "@id": "https://builtbyjoshstudio.com/#organization"
+      },
+      "category": "Spreadsheet Template",
+      "url": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html",
+      "image": "https://builtbyjoshstudio.com/images/products/budget-workbook-lite.webp",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "offers": {
+        "@type": "Offer",
+        "name": "Budget Workbook — Lite — Free Download",
+        "url": "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/502d0998-c22a-474e-a9ff-00b2fd34c213",
+        "availability": "https://schema.org/InStock",
+        "price": "0",
+        "priceCurrency": "USD",
+        "sku": "budget-workbook-lite",
+        "seller": {
+          "@id": "https://builtbyjoshstudio.com/#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": "0",
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 0,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 0,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "US",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Budget Workbook — Lite really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Budget Workbook — Lite is a $0 download with no trial period, no subscription, and no bank syncing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need paid Microsoft Excel to use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Both the Excel (.xlsx) workbook and the Google Sheets link are included in the free download, so you can use Google Sheets free in any browser or open the file in Excel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I upgrade to the full Ultimate Budget Workbook later?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Inside the Read Me tab, you will find a 35% upgrade discount code valid toward the full 23-tab Ultimate Budget Workbook with charts, Annual Summary, Bill Calendar, Transaction Log, Net Worth, Sinking Funds, and Debt Payoff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is sample data included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Clear formatting instructions, sample categories, and pre-filled guidance are included so you know which cells to edit and which formula cells stay protected."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://builtbyjoshstudio.com/free/budget-workbook-lite.html#howto",
+      "name": "How to Start Using Budget Workbook — Lite",
+      "description": "A three-step process for downloading and using Budget Workbook — Lite.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Download the Free Lite Bundle",
+          "text": "Click the free download button to complete the $0 Lemon Squeezy checkout and receive both the Excel workbook and Google Sheets copy link."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Set Up Your Control Panel",
+          "text": "Review the Read Me and Formatting Instructions tabs, then enter your income, pay frequency, and planned monthly categories in the shaded input cells."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Log Actual Spending Each Month",
+          "text": "Open the current month tab from January – December and enter actual totals — budgeted numbers and over/under indicators calculate automatically."
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="site-nav nav" aria-label="Main">
+    <div class="wrap">
+    <a href="../" class="nav-logo wordmark">Built <em>by</em> Josh Studio</a>
+    <ul class="nav-links nav__links">
+      <li><a href="../#tynkr">Tynkr Tools</a></li>
+      <li><a href="../#builtbyjosh">Zodiac Art</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../resources/">Resources</a></li>
+      <li><a href="/free/" class="active">Free</a></li>
+      <li><a href="../about.html">About</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" type="button">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    </div>
+  </nav>
+
+  <!-- PRODUCT HERO -->
+  <header class="product-hero phero phero--split wrap">
+    <div class="breadcrumb crumbs">
+      <a href="../">Home</a>
+      <span class="sep">/</span>
+      <a href="./">Free</a>
+      <span class="sep">/</span>
+      <span>Budget Workbook — Lite</span>
+    </div>
+    <div class="phero__text">
+    <p class="hero-eyebrow eyebrow">Excel + Google Sheets · Free Monthly Budget</p>
+    <h1 class="product-title">Budget Workbook — Lite <span class="italic-accent hi">| Free Control Panel and 12 Monthly Budget Tabs</span></h1>
+    <p class="product-tagline measure lead">Track your monthly budget across a full year with an auto-calculating Control Panel and 12 ready-to-use monthly tabs. Includes both Excel and Google Sheets formats in one free download — no bank login needed.</p>
+    <div class="hero-meta-chips">
+      <span class="badge badge--pos">Free</span>
+      <span class="chip">Excel + Google Sheets</span>
+      <span class="chip">12 Monthly Tabs + Control Panel</span>
+      <span class="chip">Instant Download</span>
+    </div>
+    <div class="hero-actions">
+      <!-- Both Excel (.xlsx) and Google Sheets links ship inside this single $0 Lemon Squeezy download per free/index.html -->
+      <a data-checkout="ultimate-budget-lite"
+         data-cta-label-live="Download Budget Lite (Excel + Google Sheets)"
+         href="https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/502d0998-c22a-474e-a9ff-00b2fd34c213"
+         target="_blank"
+         rel="noopener"
+         class="btn btn--primary btn--lg">
+        <span data-cta-label>Download Budget Lite (Excel + Google Sheets)</span>
+      </a>
+      <a href="../products/ultimate-budget-workbook.html" class="btn">See the Full Ultimate Budget Workbook &rarr;</a>
+    </div>
+    </div>
+    <div class="phero__media-col">
+      <figure class="product-hero-media">
+        <img src="/images/products/budget-workbook-lite.webp" srcset="/images/products/thumbs/budget-workbook-lite-640.webp 640w, /images/products/budget-workbook-lite.webp 1600w" sizes="(max-width: 900px) 92vw, 560px" alt="Budget Workbook — Lite — Excel edition preview mockup" decoding="async" fetchpriority="high" width="1600" height="1200" />
+      </figure>
+      <button type="button" class="hero-sheets-companion" data-platform-jump="sheets" aria-label="Also available in Google Sheets — view Google Sheets gallery">
+        <img class="hero-sheets-companion__thumb" src="/images/products/thumbs/budget-workbook-lite-sheets-640.webp" alt="Budget Workbook — Lite — Google Sheets edition preview mockup" loading="lazy" decoding="async" width="640" height="480" />
+        <span class="hero-sheets-companion__text">
+          <span class="hero-sheets-companion__kicker">Also included in free download</span>
+          <span class="hero-sheets-companion__label">Google Sheets edition &rarr;</span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PRODUCT GALLERY START -->
+  <section class="product-gallery" aria-label="Product previews">
+    <div class="gallery-inner">
+      <div class="gallery-eyebrow">See It In Action &middot; 8 screens per platform</div>
+      <h2 class="gallery-heading">Inside <span>the Lite Workbook</span></h2>
+      <p class="gallery-intro">Every tile below is built from real screenshots of the Lite workbook on desktop and iPad &mdash; both Excel and Google Sheets versions are included in the free download. Click any tile to expand.</p>
+
+      <div data-gallery-tabs>
+        <div class="gallery-tabs" role="tablist" aria-label="Workbook platform previews">
+          <button type="button" class="gallery-tab" role="tab" aria-selected="true" data-platform-tab="excel">Excel (Default)</button>
+          <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-platform-tab="sheets">Google Sheets</button>
+        </div>
+        <div class="gallery-panel" data-gallery-panel="excel">
+          <div class="gallery-grid" data-gallery>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-excel-02.webp" data-caption="Fourteen tabs. One place to enter numbers." aria-label="View Fourteen tabs. One place to enter numbers.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-excel-02-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-excel-02-480.webp 480w, /images/products/additional/budget-workbook-lite-excel-02.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Excel: Fourteen tabs. One place to enter numbers." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Fourteen tabs. One place to enter numbers.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-excel-03.webp" data-caption="Monthly Budget — Budget vs. actual, every month." aria-label="View Monthly Budget — Budget vs. actual, every month.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-excel-03-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-excel-03-480.webp 480w, /images/products/additional/budget-workbook-lite-excel-03.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Excel: Monthly Budget — Budget vs. actual, every month." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Monthly Budget — Budget vs. actual, every month.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-excel-04.webp" data-caption="Read Me — Five steps and you&#x27;re running." aria-label="View Read Me — Five steps and you&#x27;re running.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-excel-04-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-excel-04-480.webp 480w, /images/products/additional/budget-workbook-lite-excel-04.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Excel: Read Me — Five steps and you&#x27;re running." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Read Me — Five steps and you&#x27;re running.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-excel-05.webp" data-caption="Control Panel — Enter it once. Everything updates." aria-label="View Control Panel — Enter it once. Everything updates.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-excel-05-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-excel-05-480.webp 480w, /images/products/additional/budget-workbook-lite-excel-05.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Excel: Control Panel — Enter it once. Everything updates." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Control Panel — Enter it once. Everything updates.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-excel-06.webp" data-caption="You only touch the blue cells." aria-label="View You only touch the blue cells.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-excel-06-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-excel-06-480.webp 480w, /images/products/additional/budget-workbook-lite-excel-06.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Excel: You only touch the blue cells." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">You only touch the blue cells.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-excel-07.webp" data-caption="Runs on the iPad too." aria-label="View Runs on the iPad too.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-excel-07-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-excel-07-480.webp 480w, /images/products/additional/budget-workbook-lite-excel-07.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Excel: Runs on the iPad too." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Runs on the iPad too.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-excel-08.webp" data-caption="Start free. Upgrade when it earns it." aria-label="View Start free. Upgrade when it earns it.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-excel-08-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-excel-08-480.webp 480w, /images/products/additional/budget-workbook-lite-excel-08.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Excel: Start free. Upgrade when it earns it." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Start free. Upgrade when it earns it.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-excel-09.webp" data-caption="Know where the money went." aria-label="View Know where the money went.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-excel-09-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-excel-09-480.webp 480w, /images/products/additional/budget-workbook-lite-excel-09.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Excel: Know where the money went." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Know where the money went.</span>
+          </button>
+          </div>
+        </div>
+        <div class="gallery-panel" data-gallery-panel="sheets" hidden>
+          <div class="gallery-grid" data-gallery>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-sheets-02.webp" data-caption="Fourteen tabs. One place to enter numbers." aria-label="View Fourteen tabs. One place to enter numbers.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-sheets-02-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-sheets-02-480.webp 480w, /images/products/additional/budget-workbook-lite-sheets-02.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Google Sheets: Fourteen tabs. One place to enter numbers." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Fourteen tabs. One place to enter numbers.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-sheets-03.webp" data-caption="Monthly Budget — Budget vs. actual, every month." aria-label="View Monthly Budget — Budget vs. actual, every month.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-sheets-03-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-sheets-03-480.webp 480w, /images/products/additional/budget-workbook-lite-sheets-03.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Google Sheets: Monthly Budget — Budget vs. actual, every month." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Monthly Budget — Budget vs. actual, every month.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-sheets-04.webp" data-caption="Read Me — Five steps and you&#x27;re running." aria-label="View Read Me — Five steps and you&#x27;re running.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-sheets-04-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-sheets-04-480.webp 480w, /images/products/additional/budget-workbook-lite-sheets-04.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Google Sheets: Read Me — Five steps and you&#x27;re running." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Read Me — Five steps and you&#x27;re running.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-sheets-05.webp" data-caption="Control Panel — Enter it once. Everything updates." aria-label="View Control Panel — Enter it once. Everything updates.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-sheets-05-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-sheets-05-480.webp 480w, /images/products/additional/budget-workbook-lite-sheets-05.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Google Sheets: Control Panel — Enter it once. Everything updates." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Control Panel — Enter it once. Everything updates.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-sheets-06.webp" data-caption="You only touch the blue cells." aria-label="View You only touch the blue cells.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-sheets-06-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-sheets-06-480.webp 480w, /images/products/additional/budget-workbook-lite-sheets-06.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Google Sheets: You only touch the blue cells." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">You only touch the blue cells.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-sheets-07.webp" data-caption="Runs on the iPad too." aria-label="View Runs on the iPad too.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-sheets-07-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-sheets-07-480.webp 480w, /images/products/additional/budget-workbook-lite-sheets-07.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Google Sheets: Runs on the iPad too." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Runs on the iPad too.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-sheets-08.webp" data-caption="Start free. Upgrade when it earns it." aria-label="View Start free. Upgrade when it earns it.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-sheets-08-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-sheets-08-480.webp 480w, /images/products/additional/budget-workbook-lite-sheets-08.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Google Sheets: Start free. Upgrade when it earns it." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Start free. Upgrade when it earns it.</span>
+          </button>
+          <button class="gallery-thumb" data-src="/images/products/additional/budget-workbook-lite-sheets-09.webp" data-caption="Know where the money went." aria-label="View Know where the money went.">
+            <img src="/images/products/additional/thumbs/budget-workbook-lite-sheets-09-480.webp" srcset="/images/products/additional/thumbs/budget-workbook-lite-sheets-09-480.webp 480w, /images/products/additional/budget-workbook-lite-sheets-09.webp 1600w" sizes="(max-width: 720px) 45vw, 300px" alt="Google Sheets: Know where the money went." loading="lazy" decoding="async" width="1600" height="1200" />
+            <span class="thumb-caption">Know where the money went.</span>
+          </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="gallery-lightbox" data-lightbox data-open="false" aria-hidden="false">
+    <div class="gallery-lightbox-inner">
+      <button class="gallery-lightbox-close" aria-label="Close">&times;</button>
+      <button class="gallery-lightbox-prev" aria-label="Previous image">&lsaquo;</button>
+      <img class="gallery-lightbox-image" alt="" />
+      <div class="gallery-lightbox-caption"></div>
+      <div class="gallery-lightbox-counter"></div>
+      <button class="gallery-lightbox-next" aria-label="Next image">&rsaquo;</button>
+    </div>
+  </div>
+  <!-- PRODUCT GALLERY END -->
+
+  <!-- HYBRID MAIN LAYOUT -->
+  <div class="product-main layout wrap">
+
+    <!-- MAIN CONTENT COLUMN -->
+    <main class="main-column">
+
+      <section>
+        <div class="section-head"><div><span class="num">01</span><h2>What Is Budget Workbook — Lite?</h2></div></div>
+        <p>Budget Workbook — Lite is a free monthly budgeting spreadsheet for people who want to track a full year of income and spending in a file they actually own. Both the Excel file and the Google Sheets version ship together in one $0 download, built around a single Control Panel and twelve ready-to-use monthly tabs.</p>
+        <p>Set your income, fixed bills, variable categories, and pay frequency once in the Control Panel. Every monthly tab from January through December pulls your planned budget automatically, leaving you to type only what you actually spent so green and red variance indicators show immediately where each category landed.</p>
+        <p>You can run your entire yearly budget in the Lite workbook free with no subscription. When you want visual dashboard charts, an Annual Summary, Bill Calendar, 500-row Transaction Log, Sinking Funds, Debt Payoff Tracker, Net Worth Tracker, and the 50/30/20 analyzer, upgrade to the full 23-tab Ultimate Budget Workbook using the 35% discount code inside the Read Me tab.</p>
+      </section>
+
+      <section>
+        <div class="section-head"><div><span class="num">02</span><h2>What's Inside</h2></div></div>
+        <p>Every included module or tab from the Lite edition &mdash; ready to use as soon as you download:</p>
+        <div class="modules-list">
+          <div class="module-card card card--hair">
+            <h3>Control Panel</h3>
+            <p>Your command center — enter your income and expenses once and every monthly tab updates automatically.</p>
+            <ul class="module-features">
+              <li>Income and fixed expense entry</li>
+              <li>Variable spending budget setup</li>
+              <li>Pay frequency selector</li>
+            </ul>
+          </div>
+
+          <div class="module-card card card--hair">
+            <h3>January – December</h3>
+            <p>One tab per month tracking your budgeted amounts against what you actually spent.</p>
+            <ul class="module-features">
+              <li>Auto-filled budget from Control Panel</li>
+              <li>Manual actual spending entry</li>
+              <li>Green/red difference indicators</li>
+            </ul>
+          </div>
+
+          <div class="module-card card card--hair">
+            <h3>Read Me</h3>
+            <p>Setup guide and getting started instructions so you know exactly how to use the workbook from day one.</p>
+            <ul class="module-features">
+              <li>5-step quick start walkthrough</li>
+              <li>Color coding reference guide</li>
+              <li>Upgrade path to full workbook</li>
+            </ul>
+          </div>
+
+          <div class="module-card card card--hair">
+            <h3>Formatting Instructions</h3>
+            <p>Visual legend explaining every color and cell type so you always know what to edit and what to leave alone.</p>
+            <ul class="module-features">
+              <li>Input cell identification</li>
+              <li>Formula cell warnings</li>
+              <li>Auto-fill cell reference</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head"><div><span class="num">03</span><h2>Budget Lite vs. Full Ultimate Budget Workbook</h2></div></div>
+        <p class="comp-intro sub">See exactly what ships free in Budget Workbook — Lite and what unlocks when you move to the full version.</p>
+        <div class="table-scroll">
+          <table class="comparison-table table">
+            <thead>
+              <tr>
+                <th>Module / Tab</th>
+                <th class="col-center">Budget Lite</th>
+                <th class="highlight-col col-center">Ultimate Budget Workbook</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr><td>Control Panel</td><td class="lite-yes" aria-label="Included">&#10003;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>January – December</td><td class="lite-yes" aria-label="Included">&#10003;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>Read Me</td><td class="lite-yes" aria-label="Included">&#10003;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>Formatting Instructions</td><td class="lite-yes" aria-label="Included">&#10003;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>Dashboard</td><td class="lite-no" aria-label="Not included">&mdash;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>Annual Summary</td><td class="lite-no" aria-label="Not included">&mdash;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>Bill Calendar</td><td class="lite-no" aria-label="Not included">&mdash;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>Transaction Log</td><td class="lite-no" aria-label="Not included">&mdash;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>Net Worth Tracker</td><td class="lite-no" aria-label="Not included">&mdash;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>Sinking Funds</td><td class="lite-no" aria-label="Not included">&mdash;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>Debt Payoff Tracker</td><td class="lite-no" aria-label="Not included">&mdash;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            <tr><td>50/30/20 Rule</td><td class="lite-no" aria-label="Not included">&mdash;</td><td class="highlight lite-yes" aria-label="Included">&#10003;</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Want the complete module breakdown? <a href="../products/ultimate-budget-workbook.html">Explore the full Ultimate Budget Workbook &rarr;</a></p>
+      </section>
+
+      <section>
+        <div class="section-head"><div><span class="num">04</span><h2>How to Get Started</h2></div></div>
+        <div class="steps-list">
+          <div class="step-card card card--hair">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3>Download the Free Lite Bundle</h3>
+              <p>Click the free download button to complete the $0 Lemon Squeezy checkout and receive both the Excel workbook and Google Sheets copy link.</p>
+            </div>
+          </div>
+
+          <div class="step-card card card--hair">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3>Set Up Your Control Panel</h3>
+              <p>Review the Read Me and Formatting Instructions tabs, then enter your income, pay frequency, and planned monthly categories in the shaded input cells.</p>
+            </div>
+          </div>
+
+          <div class="step-card card card--hair">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3>Log Actual Spending Each Month</h3>
+              <p>Open the current month tab from January – December and enter actual totals — budgeted numbers and over/under indicators calculate automatically.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head"><div><span class="num">05</span><h2>Frequently Asked Questions</h2></div></div>
+        <div class="faq-list faq">
+        <details class="faq-item" open>
+          <summary><h3>Is Budget Workbook — Lite really free?</h3></summary>
+          <p>Yes. Budget Workbook — Lite is a $0 download with no trial period, no subscription, and no bank syncing.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary><h3>Do I need paid Microsoft Excel to use it?</h3></summary>
+          <p>No. Both the Excel (.xlsx) workbook and the Google Sheets link are included in the free download, so you can use Google Sheets free in any browser or open the file in Excel.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary><h3>Can I upgrade to the full Ultimate Budget Workbook later?</h3></summary>
+          <p>Yes. Inside the Read Me tab, you will find a 35% upgrade discount code valid toward the full 23-tab Ultimate Budget Workbook with charts, Annual Summary, Bill Calendar, Transaction Log, Net Worth, Sinking Funds, and Debt Payoff.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary><h3>Is sample data included?</h3></summary>
+          <p>Yes. Clear formatting instructions, sample categories, and pre-filled guidance are included so you know which cells to edit and which formula cells stay protected.</p>
+        </details>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- STICKY SIDEBAR -->
+    <aside class="sticky-sidebar buy" aria-label="Download Free Lite">
+      <div class="sidebar-label eyebrow eyebrow--plain">Free Edition</div>
+      <div class="badge badge--pos">Free</div>
+      <div class="sidebar-price buy__price">Free</div>
+      <div class="sidebar-price-note buy__meta">$0 instant download &middot; Excel + Google Sheets included</div>
+
+      <div class="sidebar-included-label label">What's Included</div>
+      <ul class="sidebar-included buy__list">
+        <li>Excel (.xlsx) + Google Sheets versions</li>
+        <li>Control Panel command center</li>
+        <li>12 monthly budget tabs (Jan – Dec)</li>
+        <li>Read Me 5-step quick start</li>
+        <li>Formatting Instructions visual key</li>
+        <li>Protected formulas &amp; sample setup</li>
+      </ul>
+
+      <a data-checkout="ultimate-budget-lite"
+         data-cta-label-live="Download Budget Lite (Excel + Google Sheets)"
+         href="https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/502d0998-c22a-474e-a9ff-00b2fd34c213"
+         target="_blank"
+         rel="noopener"
+         class="sidebar-cta btn btn--primary btn--block btn--lg">
+        <span data-cta-label>Download Budget Lite (Excel + Google Sheets)</span>
+      </a>
+
+      <ul class="sidebar-trust buy__trust">
+        <li>$0 instant download</li>
+        <li>Excel (.xlsx) + Google Sheets included</li>
+        <li>No credit card required</li>
+        <li>No subscriptions</li>
+      </ul>
+
+      <!-- TODO: upgrade discount code intentionally omitted per js/checkout-config.js (2026-08-19) — ships inside Start Here / Read Me -->
+      <aside class="buy__upgrade panel panel--inset">
+        <h3>Ready for the Full System?</h3>
+        <p>Every Lite download includes a 35% upgrade discount code inside the Read Me tab. Use it whenever you want the complete Ultimate Budget Workbook.</p>
+        <a href="../products/ultimate-budget-workbook.html" class="btn btn--block">See the Full Ultimate Budget Workbook &rarr;</a>
+      </aside>
+    </aside>
+
+  </div>
+
+  <!-- FINAL CTA -->
+  <section class="cta-band wrap">
+    <div class="cta">
+      <div>
+        <p class="cta-eyebrow eyebrow eyebrow--plain">Try It Free</p>
+        <h2>Budget a Full Year <span class="italic-accent hi">With Zero Subscriptions</span></h2>
+        <p class="cta-sub lede">Download both the Excel and Google Sheets versions of Budget Workbook — Lite at $0 and start in five minutes.</p>
+      </div>
+      <a data-checkout="ultimate-budget-lite"
+         data-cta-label-live="Download Budget Lite (Excel + Google Sheets)"
+         href="https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/502d0998-c22a-474e-a9ff-00b2fd34c213"
+         target="_blank"
+         rel="noopener"
+         class="btn btn--primary btn--lg">
+        <span data-cta-label>Download Budget Lite (Excel + Google Sheets)</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+    <p class="footer__sign">Built <em>by</em> Josh.</p>
+    <div class="footer__top">
+      <div><span class="wordmark">Built <em>by</em> Josh Studio</span><p>All digital products — instant download</p></div>
+    <ul class="footer__links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../products/">Products</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../resources/">Resources</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="https://writing.builtbyjoshstudio.com/">Writing</a></li>
+      <li><a href="/legal/">Legal</a></li>
+      <li><a href="https://tynkrtoolsandco.etsy.com" target="_blank" rel="noopener">Etsy</a></li>
+      <li><a href="https://tynkrtoolsco.substack.com/" target="_blank" rel="noopener">Substack</a></li>
+      <li><a href="https://www.youtube.com/@joshandjordanskitchen" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="https://cooking.builtbyjoshstudio.com/videos/">Kitchen Videos</a></li>
+      <li><a href="mailto:support@builtbyjoshstudio.com">Contact</a></li>
+      <li><a href="../refunds.html">Refunds</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+      <li><a href="../terms.html">Terms</a></li>
+    </ul>
+      <nav aria-label="More from Built by Josh Studio">
+        <p class="footer__label">More from the studio:</p>
+        <ul>
+          <li><a href="https://builtbyjoshstudio.com/">Built by Josh Studio</a></li>
+          <li><a href="https://tynkr.builtbyjoshstudio.com/">Tynkr apps</a></li>
+          <li><a href="https://cooking.builtbyjoshstudio.com/tools/">Kitchen tools</a></li>
+          <li><a href="https://tools.builtbyjoshstudio.com/money/">Money tools</a></li>
+          <li><a href="https://writing.builtbyjoshstudio.com/tabletop/">Tabletop tools</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer__bottom"><span>&copy; 2026 Built by Josh Studio LLC. All rights reserved.</span><span>Tynkr Tools &amp; Co and <a href="https://littleacrelearning.com" target="_blank" rel="noopener">Little Acre Learning</a> are brands of Built by Josh Studio LLC.</span></div>
+    </div>
+  </footer>
+    <!-- GA4: view_item -->
+    <script>
+      (function () {
+        if (typeof gtag !== 'function') return;
+        var slug = window.location.pathname.split('/').pop().replace('.html', '');
+        var jsonLdScripts = document.querySelectorAll('script[type="application/ld+json"]');
+        var product = null;
+        for (var i = 0; i < jsonLdScripts.length; i++) {
+          try {
+            var data = JSON.parse(jsonLdScripts[i].textContent);
+            if (data['@type'] === 'Product') { product = data; break; }
+            if (Array.isArray(data['@graph'])) {
+              for (var j = 0; j < data['@graph'].length; j++) {
+                if (data['@graph'][j]['@type'] === 'Product') { product = data['@graph'][j]; break; }
+              }
+            }
+            if (product) break;
+          } catch (e) {}
+        }
+        if (!product) return;
+        var price = product.offers && product.offers.price ? parseFloat(product.offers.price) : 0;
+        var category = "Spreadsheet Template";
+        gtag('event', 'view_item', {
+          currency: 'USD',
+          value: price,
+          items: [{
+            item_id: slug,
+            item_name: product.name,
+            item_category: category,
+            price: price,
+            quantity: 1
+          }]
+        });
+      })();
+    </script>
+
+  <script src="/js/gallery.js" defer></script>
+  <script src="/js/mobile-nav.js" defer></script>
+  <script src="/js/ga4-events.js" defer></script>
+</body>
+</html>

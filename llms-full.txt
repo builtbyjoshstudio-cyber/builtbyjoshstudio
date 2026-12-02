@@ -51,6 +51,13 @@ Every workbook ships as one combined bundle containing both Excel and Google She
 ### Free Lite Versions
 
 - [Free Lite Hub](https://builtbyjoshstudio.com/free/): $0 email-delivered Lite editions of every Creator OS Notion template and spreadsheet workbook via Lemon Squeezy, each carrying a 35% upgrade discount code inside the downloaded files.
+- [Creator Business Lite](https://builtbyjoshstudio.com/free/creator-business-lite.html): $0 Notion CRM starter (Start Here, Contacts, Leads, Deals & Opportunities)
+- [Creator Content Lite](https://builtbyjoshstudio.com/free/creator-content-lite.html): $0 Notion content starter (Start Here, Content Library, Content Pipeline)
+- [Creator Product Lite](https://builtbyjoshstudio.com/free/creator-product-lite.html): $0 Notion product catalog starter (Start Here, Products, Product Files & Assets)
+- [Creator Launch Lite](https://builtbyjoshstudio.com/free/creator-launch-lite.html): $0 Notion launch planner starter (Start Here, Launches, Launch Tasks)
+- [Creator Finance Lite](https://builtbyjoshstudio.com/free/creator-finance-lite.html): $0 Notion income and expense tracker starter (Start Here, Revenue Tracker, Expense Tracker)
+- [Home Buying & Mortgage Workbook — Lite](https://builtbyjoshstudio.com/free/home-buying-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, Affordability Dashboard, Down Payment Tracker, Beginner Guide, Read Me)
+- [Budget Workbook — Lite](https://builtbyjoshstudio.com/free/budget-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, January–December monthly tabs, Read Me, Formatting Instructions)
 
 ### Tynkr Tools & Co — The Guided Series Print Planners
 
@@ -245,6 +252,55 @@ Category: Spreadsheet Template
 What it is: A 15-tab home buying spreadsheet template for Excel and Google Sheets. Covers affordability analysis, debt-to-income ratios, rent vs buy break-even, down payment tracking, side-by-side mortgage comparison, full amortization, extra payment impact, a 23-line-item closing cost estimator, a weighted property scorer, first-year homeowner budget, and maintenance reserves.
 Free Lite version: yes ($0 on Lemon Squeezy)
 Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Creator Business Lite
+URL: https://builtbyjoshstudio.com/free/creator-business-lite.html
+SKU: tynkr-creator-business-lite
+Price: $0 USD (free download; instant email delivery)
+Category: Notion Template
+What it is: Free starter CRM for creators in Notion — includes Start Here, Contacts, Leads, and Deals & Opportunities with pre-loaded sample data. Includes a 35% upgrade discount inside Start Here toward Creator Business OS. Checkout: Lemon Squeezy ($0).
+
+### Creator Content Lite
+URL: https://builtbyjoshstudio.com/free/creator-content-lite.html
+SKU: tynkr-creator-content-lite
+Price: $0 USD (free download; instant email delivery)
+Category: Notion Template
+What it is: Free starter content system for creators in Notion — includes Start Here, Content Library, and Content Pipeline with pre-loaded sample data. Includes a 35% upgrade discount inside Start Here toward Creator Content OS. Checkout: Lemon Squeezy ($0).
+
+### Creator Product Lite
+URL: https://builtbyjoshstudio.com/free/creator-product-lite.html
+SKU: tynkr-creator-product-lite
+Price: $0 USD (free download; instant email delivery)
+Category: Notion Template
+What it is: Free starter product manager for creators in Notion — includes Start Here, Products, and Product Files & Assets with pre-loaded sample data. Includes a 35% upgrade discount inside Start Here toward Creator Product OS. Checkout: Lemon Squeezy ($0).
+
+### Creator Launch Lite
+URL: https://builtbyjoshstudio.com/free/creator-launch-lite.html
+SKU: tynkr-creator-launch-lite
+Price: $0 USD (free download; instant email delivery)
+Category: Notion Template
+What it is: Free starter launch planner for creators in Notion — includes Start Here, Launches, and Launch Tasks with pre-loaded sample data. Includes a 35% upgrade discount inside Start Here toward Creator Launch OS. Checkout: Lemon Squeezy ($0).
+
+### Creator Finance Lite
+URL: https://builtbyjoshstudio.com/free/creator-finance-lite.html
+SKU: tynkr-creator-finance-lite
+Price: $0 USD (free download; instant email delivery)
+Category: Notion Template
+What it is: Free starter finance tracker for creators in Notion — includes Start Here, Revenue Tracker, and Expense Tracker with pre-loaded sample data. Includes a 35% upgrade discount inside Start Here toward Creator Finance OS. Checkout: Lemon Squeezy ($0).
+
+### Home Buying & Mortgage Workbook — Lite
+URL: https://builtbyjoshstudio.com/free/home-buying-workbook-lite.html
+SKU: tynkr-home-buying-workbook-lite
+Price: $0 USD (free download; Excel + Google Sheets included)
+Category: Spreadsheet Template
+What it is: Free 5-tab starter home buying workbook in both Excel (.xlsx) and Google Sheets — includes Control Panel, Affordability Dashboard, Down Payment Tracker, Beginner Guide, and Read Me. Includes a 35% upgrade discount inside Read Me toward Home Buying & Mortgage Workbook. Checkout: Lemon Squeezy ($0).
+
+### Budget Workbook — Lite
+URL: https://builtbyjoshstudio.com/free/budget-workbook-lite.html
+SKU: tynkr-budget-workbook-lite
+Price: $0 USD (free download; Excel + Google Sheets included)
+Category: Spreadsheet Template
+What it is: Free starter monthly budget workbook in both Excel (.xlsx) and Google Sheets — includes Control Panel, January–December monthly tabs, Read Me, and Formatting Instructions. Includes a 35% upgrade discount inside Read Me toward Ultimate Budget Workbook. Checkout: Lemon Squeezy ($0).
 
 ### Aries Zodiac Art Bundle — 144 Print-Ready Files
 URL: https://builtbyjoshstudio.com/collections/aries-zodiac-art.html

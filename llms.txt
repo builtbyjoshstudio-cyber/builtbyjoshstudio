@@ -51,6 +51,13 @@ Every workbook ships as one combined bundle containing both Excel and Google She
 ### Free Lite Versions
 
 - [Free Lite Hub](https://builtbyjoshstudio.com/free/): $0 email-delivered Lite editions of every Creator OS Notion template and spreadsheet workbook via Lemon Squeezy, each carrying a 35% upgrade discount code inside the downloaded files.
+- [Creator Business Lite](https://builtbyjoshstudio.com/free/creator-business-lite.html): $0 Notion CRM starter (Start Here, Contacts, Leads, Deals & Opportunities)
+- [Creator Content Lite](https://builtbyjoshstudio.com/free/creator-content-lite.html): $0 Notion content starter (Start Here, Content Library, Content Pipeline)
+- [Creator Product Lite](https://builtbyjoshstudio.com/free/creator-product-lite.html): $0 Notion product catalog starter (Start Here, Products, Product Files & Assets)
+- [Creator Launch Lite](https://builtbyjoshstudio.com/free/creator-launch-lite.html): $0 Notion launch planner starter (Start Here, Launches, Launch Tasks)
+- [Creator Finance Lite](https://builtbyjoshstudio.com/free/creator-finance-lite.html): $0 Notion income and expense tracker starter (Start Here, Revenue Tracker, Expense Tracker)
+- [Home Buying & Mortgage Workbook — Lite](https://builtbyjoshstudio.com/free/home-buying-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, Affordability Dashboard, Down Payment Tracker, Beginner Guide, Read Me)
+- [Budget Workbook — Lite](https://builtbyjoshstudio.com/free/budget-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, January–December monthly tabs, Read Me, Formatting Instructions)
 
 ### Tynkr Tools & Co — The Guided Series Print Planners
 
