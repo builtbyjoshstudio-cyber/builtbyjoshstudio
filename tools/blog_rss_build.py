@@ -1,15 +1,15 @@
-"""blog_rss_build.py -- build feed.xml (RSS 2.0) for the Studio Blog from the blog/*.html posts.
+"""blog_rss_build.py -- build feed.xml (RSS 2.0) from blog/*.html posts and free/*-lite.html pages.
 
-Source of truth is each post's own markup: <title>/H1, meta description, canonical URL, the Article
-JSON-LD datePublished/dateModified/author, and the section the post sits under on blog.html (Templates,
-Learning, Projects = the studio kitchen, Money & Business, Tabletop & RPG) -> <category>. The meta-refresh
-redirect stub (no Article node) is skipped. Items are newest-first; all posts are included.
+Source of truth is each page's own markup: <title>/H1, meta description, canonical URL,
+the Article or Product JSON-LD datePublished/dateModified/author, and the section on
+blog.html -> <category> (or "Free Lite Versions" for free/*-lite.html). Meta-refresh
+redirect stubs (no dated Article/Product node) are skipped. Items are newest-first.
 
 Usage:
   python tools/blog_rss_build.py [--root <repo>] [--apply]     (dry run by default: prints the item list)
 
-Run with --apply after publishing or editing a post; commit feed.xml with the post. Pages carry
-<link rel="alternate" type="application/rss+xml" href="https://builtbyjoshstudio.com/feed.xml">.
+Run with --apply after publishing or editing a post or Lite page; commit feed.xml with it.
+Pages carry <link rel="alternate" type="application/rss+xml" href="https://builtbyjoshstudio.com/feed.xml">.
 Output is UTF-8 + CRLF (site convention). ASCII-only source on purpose.
 """
 import argparse, datetime, html, json, re, subprocess, sys
@@ -42,16 +42,24 @@ def walk(o):
             yield from walk(v)
 
 
-def article(s):
+def find_ld_node(s, types):
     for m in RX_LD.finditer(s):
         try:
             d = json.loads(m.group(1))
         except Exception:
             continue
         for n in walk(d):
-            if n.get("@type") in ("Article", "BlogPosting", "NewsArticle") and n.get("datePublished"):
+            if n.get("@type") in types and n.get("datePublished"):
                 return n
     return None
+
+
+def article(s):
+    return find_ld_node(s, ("Article", "BlogPosting", "NewsArticle"))
+
+
+def product(s):
+    return find_ld_node(s, ("Product",))
 
 
 def to_dt(v):
@@ -100,6 +108,20 @@ def build(root):
         mod = to_dt(a["dateModified"]) if a.get("dateModified") else pub
         cat = CATEGORY.get(secs.get(rel, ""), None)
         items.append((pub, mod, title, canon, desc, au, cat))
+    lite_files = subprocess.run(["git", "-C", str(root), "ls-files", "free/*-lite.html"], capture_output=True, text=True).stdout.split()
+    for rel in lite_files:
+        s = (root / rel).read_bytes().decode("utf-8")
+        p = product(s)
+        if not p:
+            continue
+        canon = re.search(r'<link rel="canonical" href="([^"]+)"', s).group(1)
+        tm = re.search(r"<title>(.*?)</title>", s, re.S)
+        title = norm(tm.group(1)) if tm else norm(p.get("name", ""))
+        dm = re.search(r'<meta name="description" content="([^"]*)"', s)
+        desc = norm(dm.group(1)) if dm else norm(p.get("description", ""))
+        pub = to_dt(p["datePublished"])
+        mod = to_dt(p["dateModified"]) if p.get("dateModified") else pub
+        items.append((pub, mod, title, canon, desc, "Josh", "Free Lite Versions"))
     items.sort(key=lambda r: (r[0], r[3]), reverse=True)
     last_build = max(max(r[0], r[1]) for r in items)
     L = ['<?xml version="1.0" encoding="UTF-8"?>',
