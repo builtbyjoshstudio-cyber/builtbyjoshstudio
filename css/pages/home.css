@@ -19,6 +19,7 @@ html { scroll-behavior: smooth; }
 .hero .day .chip { color: #fff; background: rgba(255,255,255,.14); border-color: transparent; }
 .hero .day .mock-wrap { margin-top: 36px; }
 .hero .night { background: var(--canvas); color: var(--ink); border-color: var(--line-2); }
+.hero .night .hero-ai-note { margin: var(--space-4) 0 0; font-size: var(--text-small); color: var(--muted); }
 .stats { padding-top: 20px; }
 .fiction { display: flex; gap: var(--space-6); align-items: center; margin-top: var(--space-5); padding: var(--space-5) var(--space-6); color: inherit; }
 .fiction:hover { text-decoration: none; border-color: var(--line-2); }
@@ -52,6 +53,7 @@ html { scroll-behavior: smooth; }
 #landscapes .card__media { aspect-ratio: 1; }
 .card-bbj .card__body { padding: 12px 14px 14px; }
 .card-bbj .line-tag { text-transform: none; letter-spacing: 0; color: var(--ink-2); }
+.card-bbj__meta { display: block; font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: var(--text-label); font-weight: 600; color: var(--ink); margin: 4px 0 6px; }
 .btn-buy-bbj { font-size: var(--text-small); font-weight: 600; color: var(--accent); }
 .home-tool-card .card__media { aspect-ratio: 2 / 1; }
 .news { display: grid; grid-template-columns: minmax(200px, 1fr) auto; gap: 12px; }
