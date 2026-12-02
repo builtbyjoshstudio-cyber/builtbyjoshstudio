@@ -41,12 +41,14 @@
         activeThumbs = thumbs;
         show(index);
         lightbox.setAttribute("data-open", "true");
+        lightbox.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
         if (btnClose) btnClose.focus();
       }
 
       function close() {
         lightbox.setAttribute("data-open", "false");
+        lightbox.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
         img.src = "";
         if (lastFocused && typeof lastFocused.focus === "function") {

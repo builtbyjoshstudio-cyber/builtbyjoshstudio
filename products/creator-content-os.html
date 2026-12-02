@@ -239,9 +239,9 @@
     {
       "@type": "Product",
       "name": "Creator Content OS — Free Lite Version",
-      "image": "https://builtbyjoshstudio.com/images/products/creator-content-os-lite.webp",
+      "image": "https://builtbyjoshstudio.com/images/products/creator-content-lite.webp",
       "description": "Free Lite version — a stripped-back preview of the full system. Instant download, upgrade any time with a discount code.",
-      "url": "https://builtbyjoshstudio.com/products/creator-content-os.html",
+      "url": "https://builtbyjoshstudio.com/free/creator-content-lite.html",
       "brand": {
         "@type": "Brand",
         "name": "Tynkr Tools & Co"
@@ -494,7 +494,7 @@
     </div>
   </section>
 
-  <div class="gallery-lightbox" data-lightbox data-open="false" aria-hidden="false">
+  <div class="gallery-lightbox" data-lightbox data-open="false" aria-hidden="true">
     <div class="gallery-lightbox-inner">
       <button class="gallery-lightbox-close" aria-label="Close">&times;</button>
       <button class="gallery-lightbox-prev" aria-label="Previous image">&lsaquo;</button>
@@ -655,7 +655,6 @@
       </section>
 
     
-      <p class="note">Visit the Etsy shop for the most up-to-date pricing, sales, and discounts.</p>
 
       <section>
         <div class="section-head"><div><span class="num">06</span><h2>Related Reading</h2></div></div>
@@ -904,6 +903,12 @@
           try {
             var data = JSON.parse(jsonLdScripts[i].textContent);
             if (data['@type'] === 'Product') { product = data; break; }
+            if (Array.isArray(data['@graph'])) {
+              for (var j = 0; j < data['@graph'].length; j++) {
+                if (data['@graph'][j]['@type'] === 'Product') { product = data['@graph'][j]; break; }
+              }
+            }
+            if (product) break;
           } catch (e) {}
         }
         if (!product) return;
