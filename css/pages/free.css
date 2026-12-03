@@ -70,11 +70,14 @@
 .home-tool-thumb { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; display: block; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 1.3rem; }
 .home-tool-card h3 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; color: var(--tynkr-text, var(--ink)); margin-bottom: 0.7rem; letter-spacing: -0.01em; }
 .home-tool-card p { font-family: var(--font-ui); font-size: 0.92rem; line-height: 1.65; color: var(--ink-2); margin-bottom: 1.6rem; flex: 1; }
-.home-tool-btn { align-self: flex-start; display: inline-block; background: var(--tynkr-accent, var(--accent)); color: var(--accent-ink); font-family: var(--font-ui); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.85rem 1.6rem; text-decoration: none; border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform 0.15s, box-shadow 0.15s; }
+.home-tool-btn { align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; background: var(--tynkr-accent, var(--accent)); color: var(--accent-ink); font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.7rem 1.15rem; border-radius: var(--r-s); text-decoration: none; border: 1px solid var(--tynkr-accent, var(--accent)); box-shadow: var(--shadow); white-space: nowrap; transition: transform 0.15s, box-shadow 0.15s; }
 .home-tool-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
 @media (max-width: 980px) {
   .home-tools { padding: 2rem 1.5rem 3rem; }
   .home-tools-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 359px) {
+  .home-tool-btn { white-space: normal; text-align: center; }
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .free-card { background: var(--surface); }

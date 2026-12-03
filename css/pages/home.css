@@ -65,6 +65,8 @@ html { scroll-behavior: smooth; }
 .card-bbj__meta { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: var(--text-label); font-weight: 600; color: var(--ink); white-space: nowrap; }
 .btn-buy-bbj { font-size: 0.8rem; font-weight: 600; color: var(--accent); white-space: nowrap; flex-shrink: 0; }
 .home-tool-card .card__media { aspect-ratio: 2 / 1; }
+.home-tool-card .card__foot { padding: 4px var(--space-5); }
+.home-tool-card .home-tool-btn { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
 .news { display: grid; grid-template-columns: minmax(200px, 1fr) auto; gap: 12px; }
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
 .about-brands { display: grid; gap: var(--space-5); }
