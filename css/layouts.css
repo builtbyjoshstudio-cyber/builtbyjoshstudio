@@ -181,15 +181,17 @@ body.cosmos::before, body.cosmos::after { position: fixed; inset: 0; }
 
 /* --- hubs: collections (cosmic) and products (light) ------------------------------------ */
 .shop-hero.wrap { padding-top: 56px; padding-bottom: var(--space-2); }
-.collection-grid.grid { grid-template-columns: repeat(6, 1fr); }
-.collection-grid.hub-grid--3 { grid-template-columns: repeat(3, 1fr); max-width: 900px; }
-.collection-card { color: inherit; }
+.collection-grid.grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.collection-grid.hub-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 900px; }
+.collection-card { color: inherit; min-width: 0; }
 .collection-card .card__media { aspect-ratio: 4 / 5; }
-.collection-card .card__body { padding: 12px 14px 14px; gap: 2px; }
-.collection-card .line-tag { text-transform: none; letter-spacing: 0; }
-.card-name { font-family: var(--font-display); font-size: var(--text-h4); font-weight: 700; color: var(--ink); }
-.card-price-meta { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: var(--text-label); font-weight: 600; color: var(--ink); margin-top: 2px; }
-.card-link, .card-view { font-size: var(--text-small); font-weight: 600; color: var(--accent); }
+.collection-card .card__body { padding: 14px; gap: 4px; }
+.collection-card .card-name { font-family: var(--font-display); font-size: 1rem; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; color: var(--ink); margin: 0; }
+.collection-card .card-sign { font-size: 0.8rem; font-weight: 500; line-height: 1.35; color: var(--muted); text-transform: none; letter-spacing: 0; margin: 0; }
+.collection-card__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap; margin-top: auto; padding-top: 10px; border-top: var(--hair); }
+.card-price-meta { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: var(--text-label); font-weight: 600; color: var(--ink); white-space: nowrap; }
+.collection-card .card-link { font-size: 0.8rem; font-weight: 600; color: var(--accent); white-space: nowrap; flex-shrink: 0; }
+.card-view { font-size: var(--text-small); font-weight: 600; color: var(--accent); }
 .card.product-card { padding: var(--space-5); gap: var(--space-2); color: inherit; border: var(--hair); border-radius: var(--r); box-shadow: var(--shadow); }
 .card.product-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); border-color: var(--line-2); text-decoration: none; }
 .card.product-card--media { padding: 0; gap: 0; overflow: hidden; }
@@ -354,7 +356,6 @@ body.cosmos::before, body.cosmos::after { position: fixed; inset: 0; }
 .back-to-blog, .studio-sig { text-align: center; font-size: var(--text-small); color: var(--muted); max-width: none; margin: var(--space-8) 0 0; }
 
 @media (max-width: 900px) {
-  .collection-grid.grid, .collection-grid.hub-grid--3 { grid-template-columns: repeat(3, 1fr); }
   .animal-grid, .landscapes-grouped { grid-template-columns: minmax(0, 1fr); }
   .vid-item { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .series { padding: 28px 24px; }
@@ -390,6 +391,18 @@ body.cosmos::before, body.cosmos::after { position: fixed; inset: 0; }
 }
 @media (max-width: 599px) {
   .short ul.short-specs, .short-specs { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 1023px) {
+  .collection-grid.grid, .collection-grid.hub-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+}
+@media (max-width: 720px) {
+  .collection-grid.grid, .collection-grid.hub-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .collection-grid.grid.grid--catalog, .collection-grid.hub-grid--3.grid--catalog { grid-template-columns: minmax(0, 1fr) !important; }
+}
+@media (max-width: 359px) {
+  .collection-card__foot { flex-wrap: wrap; row-gap: 4px; }
 }
 
 /* --- Pass 2 SEO/GEO comparison tables, key-value specs, and FAQs --------- */

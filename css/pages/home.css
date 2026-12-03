@@ -33,7 +33,7 @@ html { scroll-behavior: smooth; }
 .quotes .card__body p.quote { font-size: var(--text-body); font-style: italic; color: var(--ink); }
 .filters { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 24px; }
 .filter-count { font-size: var(--text-small); color: var(--muted); margin-left: 8px; }
-.filtered-out { display: none; }
+.card.filtered-out, .filtered-out { display: none; }
 .card { position: relative; }
 .card-badge { position: absolute; top: 12px; left: 12px; z-index: 1; }
 .card__foot { flex-wrap: wrap; }
@@ -46,7 +46,7 @@ html { scroll-behavior: smooth; }
 .card__foot--lite .card__actions { display: flex; flex-direction: column; gap: var(--space-2); width: 100%; min-width: 0; }
 .card__foot--lite .card__actions .btn { width: 100%; max-width: 100%; min-width: 0; white-space: normal; text-align: center; }
 .grid--5 { grid-template-columns: repeat(5, 1fr); }
-.grid--6 { grid-template-columns: repeat(6, 1fr); }
+.zodiac-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .planner .card__media { aspect-ratio: auto; padding: 14px 14px 0; border-bottom: 0; }
 .planner .card__media img { height: auto; border-radius: 4px; box-shadow: var(--shadow); }
 .planner h3 { font-size: var(--text-h4); }
@@ -55,12 +55,15 @@ html { scroll-behavior: smooth; }
 .more { margin-top: var(--space-8); }
 .zodiac { border-radius: var(--r-lg); padding: 56px 48px; border: 1px solid var(--line-2); }
 .zodiac section + section { margin-top: var(--space-16); }
+.card-bbj { color: inherit; min-width: 0; }
 .card-bbj .card__media { aspect-ratio: 4 / 5; }
 #landscapes .card__media { aspect-ratio: 1; }
-.card-bbj .card__body { padding: 12px 14px 14px; }
-.card-bbj .line-tag { text-transform: none; letter-spacing: 0; color: var(--ink-2); }
-.card-bbj__meta { display: block; font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: var(--text-label); font-weight: 600; color: var(--ink); margin: 4px 0 6px; }
-.btn-buy-bbj { font-size: var(--text-small); font-weight: 600; color: var(--accent); }
+.card-bbj .card__body { padding: 14px; gap: 4px; }
+.card-bbj .card-bbj__title { font-family: var(--font-display); font-size: 1rem; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; color: var(--ink); margin: 0; }
+.card-bbj .card-bbj__sub { font-size: 0.8rem; font-weight: 500; line-height: 1.35; color: var(--muted); margin: 0; }
+.card-bbj__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap; margin-top: auto; padding-top: 10px; border-top: var(--hair); }
+.card-bbj__meta { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: var(--text-label); font-weight: 600; color: var(--ink); white-space: nowrap; }
+.btn-buy-bbj { font-size: 0.8rem; font-weight: 600; color: var(--accent); white-space: nowrap; flex-shrink: 0; }
 .home-tool-card .card__media { aspect-ratio: 2 / 1; }
 .news { display: grid; grid-template-columns: minmax(200px, 1fr) auto; gap: 12px; }
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
@@ -75,17 +78,31 @@ html { scroll-behavior: smooth; }
 .home-guides-more { margin-top: var(--space-6); }
 .faq-wrap { max-width: 820px; }
 .faq summary h3 { margin: 0; font: inherit; letter-spacing: inherit; }
+@media (max-width: 1120px) {
+  .zodiac { padding: 48px 28px; }
+  .zodiac-grid { gap: var(--space-4); }
+}
+@media (max-width: 1023px) {
+  .zodiac-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; }
   .hero > div { padding: 48px var(--gutter); }
   .about { grid-template-columns: 1fr; gap: 32px; }
   .grid--5 { grid-template-columns: repeat(2, 1fr); }
-  .grid--6 { grid-template-columns: repeat(3, 1fr); }
   .zodiac { padding: 40px var(--gutter); }
   .fiction { align-items: flex-start; }
 }
+@media (max-width: 720px) {
+  .zodiac-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 560px) {
   .news { grid-template-columns: 1fr; }
-  .grid--5, .grid--6 { grid-template-columns: repeat(2, 1fr); }
+  .grid--5 { grid-template-columns: repeat(2, 1fr); }
+  .zodiac { padding: 28px 16px; }
+  .zodiac .zodiac-grid.grid--catalog { grid-template-columns: minmax(0, 1fr) !important; }
   .fiction { flex-direction: column; }
+}
+@media (max-width: 359px) {
+  .card-bbj__foot { flex-wrap: wrap; row-gap: 4px; }
 }
