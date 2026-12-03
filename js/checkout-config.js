@@ -101,6 +101,13 @@ window.CHECKOUT_CONFIG = {
     etsy: "https://www.etsy.com/listing/4480755182/creator-os-notion-template-bundle"
   },
 
+  "home-buying-os": {
+    name: "Home Buying OS",
+    price: 19.99,
+    category: "Notion Template",
+    ls: "PENDING"
+  },
+
   // ============================================================
   // LITE PRODUCTS (8) — $0 email-gated lead magnets via LS
   // ============================================================
@@ -159,6 +166,13 @@ window.CHECKOUT_CONFIG = {
     price: 0,
     category: "Notion Template",
     ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/50713069-e8be-4947-aff6-0dc129106fb8?embed=1"
+  },
+
+  "home-buying-os-lite": {
+    name: "Home Buying OS — Free Lite Version",
+    price: 0,
+    category: "Notion Template",
+    ls: "PENDING"
   }
 
 };

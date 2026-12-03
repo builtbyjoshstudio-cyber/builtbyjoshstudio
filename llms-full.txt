@@ -38,6 +38,7 @@ All five Creator OS templates work on the free version of Notion, ship with inst
 | Creator Launch OS | $19.99 | 6-phase launch workflow, tasks, assets, promo content, live command center | https://builtbyjoshstudio.com/products/creator-launch-os.html |
 | Creator Product OS | $19.99 | Digital product catalog, files, multi-platform listings, bundles, version history, support log | https://builtbyjoshstudio.com/products/creator-product-os.html |
 | Creator OS Full Stack | $68.99 | All 5 standalone Creator OS workspaces in one bundle (saves $30.96 off $99.95 total) | https://builtbyjoshstudio.com/products/creator-os-full-stack.html |
+| Home Buying OS | $19.99 (Coming soon) | Complete Notion field tool for buying a house — 6 connected databases (Homes scorecard, 36-step Timeline, Lenders & Quotes, 28 Documents, Contacts, Costs) + Start Here guide | https://builtbyjoshstudio.com/products/home-buying-os.html |
 
 ### Tynkr Tools & Co — Spreadsheet Workbooks (Consumer Line)
 
@@ -58,6 +59,7 @@ Every workbook ships as one combined bundle containing both Excel and Google She
 - [Creator Finance Lite](https://builtbyjoshstudio.com/free/creator-finance-lite.html): $0 Notion income and expense tracker starter (Start Here, Revenue Tracker, Expense Tracker)
 - [Home Buying & Mortgage Workbook — Lite](https://builtbyjoshstudio.com/free/home-buying-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, Affordability Dashboard, Down Payment Tracker, Beginner Guide, Read Me)
 - [Budget Workbook — Lite](https://builtbyjoshstudio.com/free/budget-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, January–December monthly tabs, Read Me, Formatting Instructions)
+- [Home Buying OS Lite](https://builtbyjoshstudio.com/free/home-buying-os-lite.html): $0 (Coming soon) Notion home buying starter (Homes 50-point scorecard, 36-step Timeline & Tasks, Start Here field guide, plus 35% off upgrade discount inside toward the full version)
 
 ### Tynkr Tools & Co — The Guided Series Print Planners
 
@@ -235,6 +237,15 @@ What it is: The complete Creator OS Notion bundle — all five templates (Conten
 Free Lite version: yes ($0 on Lemon Squeezy)
 Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
 
+### Home Buying OS
+URL: https://builtbyjoshstudio.com/products/home-buying-os.html
+SKU: tynkr-home-buying-os
+Price: $19.99 USD (one-time; Coming soon)
+Category: Notion Template
+What it is: The complete Notion field tool for buying a house — score homes while you're standing in them across 10 categories (50-point total), compare mortgage quotes side by side, and keep all 36 steps across 6 phases, 28 lender documents, contacts, and closing & first-year costs in one workspace. Pairs directly with the Home Buying & Mortgage Workbook (Excel + Google Sheets).
+Free Lite version: yes ($0 Home Buying OS Lite, Coming soon; includes a 35% off upgrade discount inside toward the full version)
+Refunds: all sales final on digital goods; technical issues always fixed.
+
 ### Ultimate Budget Workbook
 URL: https://builtbyjoshstudio.com/products/ultimate-budget-workbook.html
 SKU: tynkr-budget-bundle
@@ -301,6 +312,13 @@ SKU: tynkr-budget-workbook-lite
 Price: $0 USD (free download; Excel + Google Sheets included)
 Category: Spreadsheet Template
 What it is: Free starter monthly budget workbook in both Excel (.xlsx) and Google Sheets — includes Control Panel, January–December monthly tabs, Read Me, and Formatting Instructions. Includes a 35% upgrade discount inside Read Me toward Ultimate Budget Workbook. Checkout: Lemon Squeezy ($0).
+
+### Home Buying OS Lite
+URL: https://builtbyjoshstudio.com/free/home-buying-os-lite.html
+SKU: tynkr-home-buying-os-lite
+Price: $0 USD (free starter edition; Coming soon)
+Category: Notion Template
+What it is: Free starter Notion homebuying tracker — includes the full 10-category / 50-point Homes Scorecard, all 36 pre-loaded Timeline & Tasks steps across 6 phases, and the complete Start Here field guide (Touring Checklist, 28/36 Affordability Guide, Mortgage Quote Decoder, and Homebuying Jargon Glossary) with 4 sample homes. Includes a 35% off upgrade discount inside toward Home Buying OS ($19.99).
 
 ### Aries Zodiac Art Bundle — 144 Print-Ready Files
 URL: https://builtbyjoshstudio.com/collections/aries-zodiac-art.html
@@ -932,6 +950,28 @@ A: Yes. Lifetime updates are included. When a new version is released, you'll re
 Q: Can I customize the tabs and formulas?
 A: Yes. Input cells are open for editing. Formula cells are protected by default to prevent accidental changes, but you can unlock them if needed. The workbook is yours to customize once you download it.
 
+### FAQ — Home Buying OS (https://builtbyjoshstudio.com/products/home-buying-os.html)
+Q: Does this work on Notion's free plan?
+A: Yes — works 100% on a free Notion account on desktop and mobile.
+Q: Is it pre-loaded with checklists or blank?
+A: Both Timeline & Tasks (36 guided steps) and Documents (28 guided items) come pre-loaded and ready to use. Sample homes, quotes, contacts, and costs are included so you can see how everything connects, with dedicated "Remove Sample Data" views to clear them in a minute.
+Q: What about full 360-month amortization schedules?
+A: Home Buying OS calculates accurate monthly P&I and points cost right in Notion. For deep spreadsheet math (360-month amortization schedules, extra-payment modeling, and rent-vs-buy analysis), it pairs directly with the Home Buying & Mortgage Workbook (Excel + Google Sheets).
+Q: Can I try Home Buying OS Lite first and upgrade later?
+A: Yes. Home Buying OS Lite is free (Coming soon) and includes a 35% off upgrade discount inside the template toward the full Home Buying OS.
+Q: Will I get updates if the template improves?
+A: Yes. Lifetime updates are included.
+
+### FAQ — Home Buying OS Lite (https://builtbyjoshstudio.com/free/home-buying-os-lite.html)
+Q: Is Home Buying OS Lite really free?
+A: Yes. It is $0 forever with no subscription and no credit card required — and gives you the full Homes Scorecard, all 36 guided tasks, and the Start Here guide.
+Q: Do I need a paid Notion account?
+A: No. Home Buying OS Lite runs 100% on Notion's free plan and works on desktop, iPad, and mobile.
+Q: Can I upgrade to Home Buying OS later?
+A: Yes. A 35% off upgrade discount is included inside the template toward the full Home Buying OS whenever you want Lenders & Quotes, the 28-item Documents walkthrough, Contacts, and Costs.
+Q: Is sample data included?
+A: Yes. Four sample homes and all 36 pre-loaded homebuying tasks are ready right away, with a one-view cleanup option to clear sample homes cleanly when you start touring.
+
 ### FAQ — Chinese zodiac art — all 12 animals (https://builtbyjoshstudio.com/collections/chinese-zodiac-art.html)
 Q: Where can I buy Chinese zodiac art prints online?
 A: The full Chinese zodiac art print collection is available to buy direct on this site. All 12 animals are available as instant digital download bundles — you check out securely on builtbyjoshstudio.com, download the high-resolution files immediately, and print them at home or at a local print shop. No physical product is shipped.
@@ -951,8 +991,8 @@ Q: Which Chinese zodiac years belong to each animal?
 A: The Chinese zodiac repeats every 12 years from Rat through Pig, changing at Lunar New Year in late January or February. For example, Snake years include 1965, 1977, 1989, 2001, 2013, and 2025, while Horse years include 1966, 1978, 1990, 2002, 2014, and 2026. Check the birth-year list on any animal card above to jump straight to that bundle.
 
 ### FAQ — Notion Templates & Budget Spreadsheets Hub (https://builtbyjoshstudio.com/products/)
-Q: Do I need a paid Notion account for the Creator OS templates?
-A: No. All five Creator OS Notion templates work on a free Notion plan. Duplicate a template into your workspace and use it right away with no subscription required.
+Q: Do I need a paid Notion account for the Notion OS templates?
+A: No. All Creator OS templates and Home Buying OS work on a free Notion plan. Duplicate a template into your workspace and use it right away with no subscription required.
 Q: Do the Excel and Google Sheets workbooks include both formats?
 A: Yes. Both the Ultimate Budget Workbook ($22.99) and the Home Buying & Mortgage Workbook ($22.99) ship as one bundle containing both the Excel file and the Google Sheets version.
 Q: How much does the Creator OS Full Stack save compared to buying individually?

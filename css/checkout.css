@@ -29,3 +29,6 @@
 .related-reading a { color: var(--accent); text-decoration: none; font-weight: 500; display: inline-block; }
 .related-reading a:hover { color: var(--ink); }
 .related-reading a::after { content: ' \2192'; opacity: 0.6; }
+
+/* --- coming soon button state (high contrast, non-clickable) -------------------- */
+.btn--soon, .btn--soon:disabled { opacity: 1; background: var(--surface-2); color: var(--ink-2); border: 1px dashed var(--line-2); box-shadow: none; cursor: default; pointer-events: none; }

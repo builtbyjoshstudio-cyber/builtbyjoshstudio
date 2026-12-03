@@ -24,6 +24,7 @@
     // Tynkr Notion templates
     if (slug === 'creator-os-full-stack') return 'Notion Template';
     if (/^creator-.+-os$/.test(slug)) return 'Notion Template';
+    if (slug === 'home-buying-os' || slug === 'home-buying-os-lite') return 'Notion Template';
     // Tynkr spreadsheets
     if (slug === 'ultimate-budget-workbook' || slug === 'home-buying-mortgage-workbook') return 'Spreadsheet';
     // Western zodiac art (12 per-sign pages)

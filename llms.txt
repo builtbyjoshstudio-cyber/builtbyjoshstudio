@@ -38,6 +38,7 @@ All five Creator OS templates work on the free version of Notion, ship with inst
 | Creator Launch OS | $19.99 | 6-phase launch workflow, tasks, assets, promo content, live command center | https://builtbyjoshstudio.com/products/creator-launch-os.html |
 | Creator Product OS | $19.99 | Digital product catalog, files, multi-platform listings, bundles, version history, support log | https://builtbyjoshstudio.com/products/creator-product-os.html |
 | Creator OS Full Stack | $68.99 | All 5 standalone Creator OS workspaces in one bundle (saves $30.96 off $99.95 total) | https://builtbyjoshstudio.com/products/creator-os-full-stack.html |
+| Home Buying OS | $19.99 (Coming soon) | Complete Notion field tool for buying a house — 6 connected databases (Homes scorecard, 36-step Timeline, Lenders & Quotes, 28 Documents, Contacts, Costs) + Start Here guide | https://builtbyjoshstudio.com/products/home-buying-os.html |
 
 ### Tynkr Tools & Co — Spreadsheet Workbooks (Consumer Line)
 
@@ -58,6 +59,7 @@ Every workbook ships as one combined bundle containing both Excel and Google She
 - [Creator Finance Lite](https://builtbyjoshstudio.com/free/creator-finance-lite.html): $0 Notion income and expense tracker starter (Start Here, Revenue Tracker, Expense Tracker)
 - [Home Buying & Mortgage Workbook — Lite](https://builtbyjoshstudio.com/free/home-buying-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, Affordability Dashboard, Down Payment Tracker, Beginner Guide, Read Me)
 - [Budget Workbook — Lite](https://builtbyjoshstudio.com/free/budget-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, January–December monthly tabs, Read Me, Formatting Instructions)
+- [Home Buying OS Lite](https://builtbyjoshstudio.com/free/home-buying-os-lite.html): $0 (Coming soon) Notion home buying starter (Homes 50-point scorecard, 36-step Timeline & Tasks, Start Here field guide, plus 35% off upgrade discount inside toward the full version)
 
 ### Tynkr Tools & Co — The Guided Series Print Planners
 

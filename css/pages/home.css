@@ -80,6 +80,8 @@ html { scroll-behavior: smooth; }
 .home-guides-more { margin-top: var(--space-6); }
 .faq-wrap { max-width: 820px; }
 .faq summary h3 { margin: 0; font: inherit; letter-spacing: inherit; }
+.btn--soon, .btn--soon:disabled { opacity: 1; background: var(--surface-2); color: var(--ink-2); border: 1px dashed var(--line-2); box-shadow: none; cursor: default; pointer-events: none; }
+.card__foot .btn--soon { text-transform: none; letter-spacing: 0; font-size: var(--text-small); font-weight: 600; }
 @media (max-width: 1120px) {
   .zodiac { padding: 48px 28px; }
   .zodiac-grid { gap: var(--space-4); }
