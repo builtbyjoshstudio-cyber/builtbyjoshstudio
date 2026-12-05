@@ -14,7 +14,7 @@
  * </a>
  *
  * Optional override attributes on the element:
- *   data-cta-label-live    — label text to use when LS is live (defaults: "Buy Now")
+ *   data-cta-label-live    — label text to use when the checkout is live (defaults: "Buy Now")
  *
  * Optional parent wrapper:
  *   <section data-lite-section>...</section>
@@ -22,9 +22,10 @@
  *
  * STATE LOGIC
  * -----------
- *   LIVE:         config.ls is a real URL  -> overlay checkout via lemon.js, on this domain
- *   PENDING-PAID: config.ls === "PENDING" AND config.etsy exists  -> leave HTML href alone
- *   PENDING-LITE: config.ls === "PENDING" AND no config.etsy      -> hide the element
+ *   GUMROAD:      config.gumroad is set      -> link to the Gumroad product page, new tab
+ *   LS LIVE:      config.ls is a real URL    -> overlay checkout via lemon.js, on this domain
+ *   PENDING-PAID: no live URL, config.etsy exists  -> leave HTML href alone
+ *   PENDING-LITE: no live URL, no config.etsy      -> hide the element
  *
  * Pages without JS still work for paid items because the Etsy fallback is in static HTML.
  * Lite buttons are hidden by default in CSS to prevent flash-of-unavailable-button (FOUC).
@@ -54,11 +55,15 @@
         return;
       }
 
+      var gumroadLive = !!product.gumroad;
       var lsLive = product.ls && product.ls !== "PENDING";
       var hasEtsy = !!product.etsy;
       var isFree = product.price === 0;
 
-      if (lsLive && isFree) {
+      if (gumroadLive) {
+        // Gumroad: the product page is the checkout (paid and $0+ Lite alike).
+        wireGumroad(el, product, isFree);
+      } else if (lsLive && isFree) {
         // Free / lead-magnet items: skip the lemon.js overlay entirely and open
         // the LS hosted checkout in a new tab. The overlay path adds a "Confirm
         // Checkout" pre-modal for $0 SKUs that then top-level-redirects to LS
@@ -93,6 +98,21 @@
     el.classList.add("lemonsqueezy-button");
 
     var liveLabel = el.getAttribute("data-cta-label-live") || "Buy Now";
+    setLabel(el, liveLabel);
+
+    revealElement(el);
+  }
+
+  function wireGumroad(el, product, isFree) {
+    // Plain link to the Gumroad product page in a new tab, so the site tab stays
+    // open behind it. No ?embed=1, no overlay script. gumroad_click (ga4-events.js)
+    // and add_to_cart (below) both fire on the click.
+    el.setAttribute("href", product.gumroad);
+    el.setAttribute("target", "_blank");
+    el.setAttribute("rel", "noopener");
+    el.classList.remove("lemonsqueezy-button");
+
+    var liveLabel = el.getAttribute("data-cta-label-live") || (isFree ? "Get It Free" : "Buy Now");
     setLabel(el, liveLabel);
 
     revealElement(el);
@@ -184,9 +204,9 @@
   // Mirrors the equivalent listener in /js/ls-checkout-btn.js for Collection-
   // page .ls-checkout-btn buttons. Fires when a user clicks a buy button on
   // a Tynkr product page (paid or lite). Reads name/price/category from
-  // window.CHECKOUT_CONFIG keyed by data-checkout="<key>". Lemon Squeezy's
-  // overlay intercept fires on the same click, but the click event still
-  // bubbles, so this delegation fires alongside without interfering.
+  // window.CHECKOUT_CONFIG keyed by data-checkout="<key>". For Gumroad buttons
+  // this is the last on-site funnel step (Gumroad's checkout and purchase happen
+  // off-site); ga4-events.js adds a gumroad_click outbound event on the same click.
   //
   // NOTE: config.category is set per-SKU in checkout-config.js; the
   // "Notion Template" literal below is only a fallback for entries without one.

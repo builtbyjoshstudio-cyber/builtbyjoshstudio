@@ -145,7 +145,37 @@
     });
   });
 
+  // -- 1d. Gumroad outbound clicks. Tynkr templates, workbooks, Lites and the
+  //        Guided Series PDFs check out on Gumroad's own product pages, so this
+  //        click is the last step GA4 can see; Gumroad's dashboard covers the
+  //        views and sales after it. product_slug is the /l/<slug> part of the
+  //        URL; value/item_name come from CHECKOUT_CONFIG when the link is a
+  //        [data-checkout] button (the planner PDF links have no config entry).
+  document.addEventListener('click', function (e) {
+    const link = e.target.closest('a');
+    if (!link || !link.href) return;
+    if (link.href.indexOf('gumroad.com') === -1) return;
+    if (typeof gtag !== 'function') return;
+    const m = link.href.match(/gumroad\.com\/l\/([\w-]+)/);
+    const key = link.getAttribute('data-checkout');
+    const config = key && window.CHECKOUT_CONFIG && window.CHECKOUT_CONFIG[key];
+    gtag('event', 'gumroad_click', {
+      link_url: link.href,
+      link_domain: 'gumroad.com',
+      product_slug: m ? m[1] : '',
+      item_name: config ? config.name : '',
+      value: config ? (parseFloat(config.price) || 0) : 0,
+      currency: 'USD',
+      source_page: window.location.pathname,
+      link_text: (link.innerText || '').trim().substring(0, 100),
+      outbound: true,
+      transport_type: 'beacon'
+    });
+  });
+
   // -- 2 + 3. Lemon Squeezy: begin_checkout + purchase -----------------------
+  // (Since the Gumroad move these fire only for the zodiac collection bundles,
+  // which still check out through the Lemon Squeezy overlay.)
   // LS uses the documented LemonSqueezy.Setup({ eventHandler }) callback API
   // (NOT a DOM event). __ga4SetupLemonSqueezy() below polls until the lemon.js
   // SDK is loaded, then wires this handler. Payload shape:

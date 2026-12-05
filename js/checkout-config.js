@@ -7,26 +7,25 @@
  * --------------
  * Every buy button on the site uses `data-checkout="<key>"` instead of a hardcoded href.
  * /js/checkout.js reads that attribute, looks up this config, and wires the button:
- *   - If `ls` is a real URL  -> opens Lemon Squeezy overlay checkout on this domain
- *   - If `ls` is "PENDING" and `etsy` exists  -> falls back to Etsy listing (paid items only)
- *   - If `ls` is "PENDING" and no `etsy`      -> hides the button (lite items, not yet released)
+ *   - If `gumroad` is set        -> links to the Gumroad product page (new tab)
+ *   - Else if `ls` is a real URL -> Lemon Squeezy (overlay for paid, hosted page for $0)
+ *   - Else if `etsy` exists      -> leaves the static Etsy href (paid items only)
+ *   - Otherwise                  -> hides the button (lite items, not yet released)
  *
- * LEMON SQUEEZY SETUP
- * -------------------
- * LS store URL:    https://builtbyjoshstudio.lemonsqueezy.com/
- * Overlay URL:     https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/<uuid>?embed=1
- *                  IMPORTANT: the ?embed=1 query parameter is REQUIRED for the
- *                  overlay flow to stay on-domain. Without it, free items show
- *                  a "Confirm Checkout" modal that top-level-redirects to LS,
- *                  defeating the on-domain experience. Always include it.
+ * GUMROAD SETUP (since 2026-12; Lemon Squeezy shuts down 2027-03-31)
+ * ------------------------------------------------------------------
+ * Store URL:       https://tynkrtoolsco.gumroad.com/
+ * Product URL:     https://tynkrtoolsco.gumroad.com/l/<slug>
+ *                  The product page IS the checkout. Do not add ?embed=1.
+ *                  (Optional: ?wanted=true skips straight to Gumroad's checkout.)
+ * Lite pricing:    $0+ pay-what-you-want; the buyer enters $0 and an email.
  * Upgrade code:    never published on the site or in this file (Josh's rule, 2026-08-19).
- *                  The code ships inside the Lite downloads; matching codes exist on LS
- *                  AND Etsy so lite users can redeem on either platform.
- * Lite pricing:    $0 lead magnet — LS captures email, delivers file, builds list
+ *                  The code ships inside the Lite downloads.
+ * Tracking:        /js/ga4-events.js sends `gumroad_click` for every gumroad.com link;
+ *                  the add_to_cart listener in /js/checkout.js still fires for these buttons.
  *
- * Deploying these URLs to main flips every buy button on the site to native overlay
- * checkout simultaneously. lemon.js is auto-loaded by /js/checkout.js when any LS URL
- * is detected, so no further code changes are required.
+ * The zodiac collection bundles are NOT in this file: they use /js/ls-checkout-btn.js
+ * and stay on Lemon Squeezy until they move.
  *
  * NEVER hardcode a checkout URL outside this file. Every change goes through here.
  */
@@ -34,14 +33,14 @@
 window.CHECKOUT_CONFIG = {
 
   // ============================================================
-  // PAID PRODUCTS (8) — wired to Lemon Squeezy overlay checkout
+  // PAID PRODUCTS (9) — Gumroad product pages
   // ============================================================
 
   "ultimate-budget-bundle": {
     name: "Ultimate Budget Workbook — Excel + Google Sheets Bundle",
     price: 22.99,
     category: "Spreadsheet",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/bce39a70-63d8-48d6-a239-bc681b6792d4?embed=1",
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/rpwqju",
     etsy: "https://www.etsy.com/listing/4482518408/budget-template-workbook-bundle-excel"
   },
 
@@ -49,7 +48,7 @@ window.CHECKOUT_CONFIG = {
     name: "Home Buying & Mortgage Workbook — Excel + Google Sheets Bundle",
     price: 22.99,
     category: "Spreadsheet",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/99ab4dc9-9195-41cb-826e-4981359b5959?embed=1",
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/czgexu",
     etsy: "https://www.etsy.com/listing/4485295506/home-buying-mortgage-workbook-bundle"
   },
 
@@ -57,7 +56,7 @@ window.CHECKOUT_CONFIG = {
     name: "Creator Business OS",
     price: 19.99,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/c7e0a41d-e208-4d25-aa1f-e233ed2c97fc?embed=1",
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/creatorbusinessos",
     etsy: "https://www.etsy.com/listing/4480399869/creator-business-os-notion-crm-template"
   },
 
@@ -65,7 +64,7 @@ window.CHECKOUT_CONFIG = {
     name: "Creator Content OS",
     price: 19.99,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/92422468-0ad9-4717-9170-c469dc55c467?embed=1",
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/creatorcontentos",
     etsy: "https://www.etsy.com/listing/4480397323/creator-content-os-notion-management"
   },
 
@@ -73,7 +72,7 @@ window.CHECKOUT_CONFIG = {
     name: "Creator Finance OS",
     price: 19.99,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/eed4bb22-0bfd-46a6-8903-9bde3a3a865b?embed=1",
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/creatorfinanceos",
     etsy: "https://www.etsy.com/listing/4480393057/notion-finance-template-creator-budget"
   },
 
@@ -81,7 +80,7 @@ window.CHECKOUT_CONFIG = {
     name: "Creator Launch OS",
     price: 19.99,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/aa63332c-03e4-4cef-9ecd-c70d85cd2508?embed=1",
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/creatorlaunchos",
     etsy: "https://www.etsy.com/listing/4480408446/creator-launch-os-notion-template-o"
   },
 
@@ -89,7 +88,7 @@ window.CHECKOUT_CONFIG = {
     name: "Creator Product OS",
     price: 19.99,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/9f7ab2b9-c8d4-4c25-842c-4cf517fba94b?embed=1",
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/yopmrx",
     etsy: "https://www.etsy.com/listing/4480423266/creator-product-os-notion-template-o"
   },
 
@@ -97,7 +96,7 @@ window.CHECKOUT_CONFIG = {
     name: "Creator OS Full Stack Bundle",
     price: 68.99,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/86efef37-2592-4285-93ef-7f766ce036c8?embed=1",
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/ttpyrm",
     etsy: "https://www.etsy.com/listing/4480755182/creator-os-notion-template-bundle"
   },
 
@@ -105,74 +104,74 @@ window.CHECKOUT_CONFIG = {
     name: "Home Buying OS",
     price: 19.99,
     category: "Notion Template",
-    ls: "PENDING"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/homebuyingos"
   },
 
   // ============================================================
-  // LITE PRODUCTS (8) — $0 email-gated lead magnets via LS
+  // LITE PRODUCTS (9) — $0+ pay-what-you-want on Gumroad (email-gated)
   // ============================================================
 
   "ultimate-budget-lite": {
     name: "Ultimate Budget Workbook — Free Lite Version",
     price: 0,
     category: "Spreadsheet",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/502d0998-c22a-474e-a9ff-00b2fd34c213?embed=1"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/zuozdb"
   },
 
   "home-buying-lite": {
     name: "Home Buying & Mortgage Workbook — Free Lite Version",
     price: 0,
     category: "Spreadsheet",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/5dd13171-4078-4784-9367-602736b80687?embed=1"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/fmswoa"
   },
 
   "creator-business-os-lite": {
     name: "Creator Business OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/d40e11ca-790f-4fc9-bd5e-48c19754c76c?embed=1"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/wjyxzi"
   },
 
   "creator-content-os-lite": {
     name: "Creator Content OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/86ce1e9d-08a6-47d8-922a-d92d51086f35?embed=1"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/zfpxzm"
   },
 
   "creator-finance-os-lite": {
     name: "Creator Finance OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/ccd676b6-cbe8-4f46-bfaf-0c224f3cc1a0?embed=1"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/epwlrm"
   },
 
   "creator-launch-os-lite": {
     name: "Creator Launch OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/ea059392-d50f-4d5e-912b-1d782ec0cdae?embed=1"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/tamuro"
   },
 
   "creator-product-os-lite": {
     name: "Creator Product OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/fd1c1fa9-4dd6-4339-b694-3116a1585e49?embed=1"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/qnwfkk"
   },
 
   "creator-os-full-stack-lite": {
     name: "Creator OS Full Stack — Free Lite Sampler",
     price: 0,
     category: "Notion Template",
-    ls: "https://builtbyjoshstudio.lemonsqueezy.com/checkout/buy/50713069-e8be-4947-aff6-0dc129106fb8?embed=1"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/kaoec"
   },
 
   "home-buying-os-lite": {
     name: "Home Buying OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    ls: "PENDING"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/homebuyingoslite"
   }
 
 };

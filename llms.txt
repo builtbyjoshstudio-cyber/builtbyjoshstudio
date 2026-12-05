@@ -37,7 +37,7 @@ All five Creator OS templates work on the free version of Notion, ship with inst
 | Creator Launch OS | $19.99 | 6-phase launch workflow, tasks, assets, promo content, live command center | https://builtbyjoshstudio.com/products/creator-launch-os.html |
 | Creator Product OS | $19.99 | Digital product catalog, files, multi-platform listings, bundles, version history, support log | https://builtbyjoshstudio.com/products/creator-product-os.html |
 | Creator OS Full Stack | $68.99 | All 5 standalone Creator OS workspaces in one bundle (saves $30.96 off $99.95 total) | https://builtbyjoshstudio.com/products/creator-os-full-stack.html |
-| Home Buying OS | $19.99 (Coming soon) | Complete Notion field tool for buying a house — 6 connected databases (Homes scorecard, 36-step Timeline, Lenders & Quotes, 28 Documents, Contacts, Costs) + Start Here guide | https://builtbyjoshstudio.com/products/home-buying-os.html |
+| Home Buying OS | $19.99 | Complete Notion field tool for buying a house — 6 connected databases (Homes scorecard, 36-step Timeline, Lenders & Quotes, 28 Documents, Contacts, Costs) + Start Here guide | https://builtbyjoshstudio.com/products/home-buying-os.html |
 
 ### Tynkr Tools & Co — Spreadsheet Workbooks (Consumer Line)
 
@@ -50,7 +50,7 @@ Every workbook ships as one combined bundle containing both Excel and Google She
 
 ### Free Lite Versions
 
-- [Free Lite Hub](https://builtbyjoshstudio.com/free/): $0 email-delivered Lite editions of every Creator OS Notion template and spreadsheet workbook via Lemon Squeezy, each carrying a 35% upgrade discount code inside the downloaded files.
+- [Free Lite Hub](https://builtbyjoshstudio.com/free/): $0 email-delivered Lite editions of every Creator OS Notion template and spreadsheet workbook via Gumroad, each carrying a 35% upgrade discount code inside the downloaded files.
 - [Creator Business Lite](https://builtbyjoshstudio.com/free/creator-business-lite.html): $0 Notion CRM starter (Start Here, Contacts, Leads, Deals & Opportunities)
 - [Creator Content Lite](https://builtbyjoshstudio.com/free/creator-content-lite.html): $0 Notion content starter (Start Here, Content Library, Content Pipeline)
 - [Creator Product Lite](https://builtbyjoshstudio.com/free/creator-product-lite.html): $0 Notion product catalog starter (Start Here, Products, Product Files & Assets)
@@ -58,13 +58,13 @@ Every workbook ships as one combined bundle containing both Excel and Google She
 - [Creator Finance Lite](https://builtbyjoshstudio.com/free/creator-finance-lite.html): $0 Notion income and expense tracker starter (Start Here, Revenue Tracker, Expense Tracker)
 - [Home Buying & Mortgage Workbook — Lite](https://builtbyjoshstudio.com/free/home-buying-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, Affordability Dashboard, Down Payment Tracker, Beginner Guide, Read Me)
 - [Budget Workbook — Lite](https://builtbyjoshstudio.com/free/budget-workbook-lite.html): $0 Excel + Google Sheets bundle (Control Panel, January–December monthly tabs, Read Me, Formatting Instructions)
-- [Home Buying OS Lite](https://builtbyjoshstudio.com/free/home-buying-os-lite.html): $0 (Coming soon) Notion home buying starter (Homes 50-point scorecard, 36-step Timeline & Tasks, Start Here field guide, plus 35% off upgrade discount inside toward the full version)
+- [Home Buying OS Lite](https://builtbyjoshstudio.com/free/home-buying-os-lite.html): $0 Notion home buying starter (Homes 50-point scorecard, 36-step Timeline & Tasks, Start Here field guide, plus 35% off upgrade discount inside toward the full version)
 
 ### Tynkr Tools & Co — The Guided Series Print Planners
 
-Undated 8.5 × 11 inch paperbacks printed on demand by Amazon, with printable $7.99 PDF editions on Etsy.
+Undated 8.5 × 11 inch paperbacks printed on demand by Amazon, with printable $7.99 PDF editions on Gumroad and Etsy. Complete Guided Series Bundle (all 5 PDFs): $19.99 at https://tynkrtoolsco.gumroad.com/l/guided-series-bundle-pdf
 
-| Planner | Pages | Paperback (Amazon) | PDF (Etsy) | URL |
+| Planner | Pages | Paperback (Amazon) | PDF (Gumroad, Etsy) | URL |
 |---|---|---|---|---|
 | The Guided Budget Planner | 150 | $14.99 | $7.99 | https://builtbyjoshstudio.com/planners/guided-budget-planner.html |
 | The Guided Debt Payoff Planner | 98 | $12.99 | $7.99 | https://builtbyjoshstudio.com/planners/guided-debt-payoff-planner.html |
@@ -102,7 +102,7 @@ Privacy-first, local-first Windows desktop software (data stays in local files o
 
 ## Beyond the Studio & Commerce Facts
 
-- **Checkout**: Lemon Squeezy (`builtbyjoshstudio.lemonsqueezy.com`) is the primary checkout for templates, workbooks, the cookbook, and digital zodiac art bundles with instant delivery and no account required. Etsy (`tynkrtoolsandco.etsy.com` and `etsy.com/shop/BuiltByJoshStudio`) is a secondary storefront; Amazon carries print paperbacks and books; Redbubble (`redbubble.com/people/BBJStudio/shop`) carries celestial zodiac designs on finished goods; Microsoft Store handles Tynkr desktop app purchases.
+- **Checkout**: Gumroad (`tynkrtoolsco.gumroad.com`) is the primary checkout for Tynkr templates, workbooks, the free Lite versions, and the Guided Series planner PDFs, with instant delivery and no account required. Lemon Squeezy (`builtbyjoshstudio.lemonsqueezy.com`) handles the digital zodiac art bundles and the cookbook ebook. Etsy (`tynkrtoolsandco.etsy.com` and `etsy.com/shop/BuiltByJoshStudio`) is a secondary storefront; Amazon carries print paperbacks and books; Redbubble (`redbubble.com/people/BBJStudio/shop`) carries celestial zodiac designs on finished goods; Microsoft Store handles Tynkr desktop app purchases.
 - **Policies**: [Refund Policy](https://builtbyjoshstudio.com/refunds.html) (digital sales final with legally required exceptions; technical issues fixed; Microsoft handles desktop app refunds) · [Privacy Policy](https://builtbyjoshstudio.com/privacy.html) · [Terms of Service](https://builtbyjoshstudio.com/terms.html)
 - **Other studio properties**: [Little Acre Learning](https://littleacrelearning.com/) (children's books & printables — separate brand of Built by Josh Studio LLC) · [Substack Newsletter](https://tynkrtoolsco.substack.com/) · [YouTube — Josh & Jordan's Kitchen](https://www.youtube.com/@joshandjordanskitchen) · [YouTube — Tales of Ink & Shadows Studio](https://www.youtube.com/@TalesofInkShadowsStudio) · [Linktree](https://linktr.ee/builtbyjoshstudio)
 
