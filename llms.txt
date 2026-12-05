@@ -1,13 +1,13 @@
 # Built by Josh Studio
 
-> Creative & technical studio in Kansas — built from the ground up by one person (Josh): Tynkr Tools & Co Notion OS templates, Excel + Google Sheets workbooks, The Guided Series print planners, Tynkr local-first Windows desktop apps, zodiac digital art print bundles, J.S. Warden fiction, the Nước Mắm cookbook, Josh & Jordan's Kitchen videos, and free browser utilities.
+> Creative & technical studio in Kansas — built from the ground up by one person (Josh). builtbyjoshstudio.com is the studio hub: Tynkr Tools & Co Notion OS templates, Excel + Google Sheets workbooks, The Guided Series print planners, and the studio blog. The wider studio adds Tynkr local-first Windows desktop apps, free browser utilities, J.S. Warden fiction, the Nước Mắm cookbook, and Josh & Jordan's Kitchen videos and Kitchen Reference Prints.
 
 ## About & Authority
 
 - **Legal entity**: Built by Josh Studio LLC, a Kansas limited liability company (Kansas Business ID 10076138), formed in 2026; studio began in 2025.
 - **Founder**: Josh — solo developer, author, designer, and support contact across all studio lines. `support@builtbyjoshstudio.com` is answered directly by the founder.
 - **Studio network (five canonical sites)**:
-  - Root commerce, templates, planners, zodiac art & blog: https://builtbyjoshstudio.com/
+  - Studio hub — Notion templates, workbooks, Guided Planners & studio blog: https://builtbyjoshstudio.com/
   - Desktop apps (Tynkr Tools & Co): https://tynkr.builtbyjoshstudio.com/ (index: https://tynkr.builtbyjoshstudio.com/llms.txt)
   - Cooking, recipes, cookbook & kitchen tools: https://cooking.builtbyjoshstudio.com/ (index: https://cooking.builtbyjoshstudio.com/llms.txt)
   - Money & business browser tools: https://tools.builtbyjoshstudio.com/money/ (index: https://tools.builtbyjoshstudio.com/llms.txt)
@@ -17,7 +17,6 @@
   - [Home](https://builtbyjoshstudio.com/)
   - [Products Hub](https://builtbyjoshstudio.com/products/)
   - [Guided Planners Hub](https://builtbyjoshstudio.com/planners/)
-  - [Zodiac Art Collections](https://builtbyjoshstudio.com/collections/)
   - [Free Lite Versions & Tools](https://builtbyjoshstudio.com/free/)
   - [Studio Blog](https://builtbyjoshstudio.com/blog.html) · [RSS](https://builtbyjoshstudio.com/feed.xml)
   - [Resources](https://builtbyjoshstudio.com/resources/)
@@ -73,18 +72,6 @@ Undated 8.5 × 11 inch paperbacks printed on demand by Amazon, with printable $7
 | The Guided Savings Planner | 98 | $12.99 | $7.99 | https://builtbyjoshstudio.com/planners/guided-savings-planner.html |
 | The Guided Wedding Planner | 97 | $12.99 | $7.99 | https://builtbyjoshstudio.com/planners/guided-wedding-planner.html |
 
-### Zodiac Art — Digital Print Bundles (Built by Josh Studio)
-
-Instant-download 300 DPI PNG + JPG files (1:1, 4:5, 2:3 print ratios, up to 6000 × 9000 px, sRGB) with personal use + limited POD up to 100 prints per design.
-
-| Collection Line | Scope | Files | Price | Entry Page |
-|---|---|---|---|---|
-| Western Zodiac Sign Bundles | 12 individual signs (Aries–Pisces) | 144 files / sign (24 designs, 14 styles) | $10.99 / sign | https://builtbyjoshstudio.com/collections/aries-zodiac-art.html |
-| Western Realms Bundles | 12 individual signs (Aries–Pisces) | 48 files / sign (4 realms × 2 variants) | $7.99 / sign | https://builtbyjoshstudio.com/collections/aries-zodiac-realms.html |
-| Chinese Zodiac Lunar Guardians | 12 individual animals (Rat–Pig) | 48 files / animal (8 designs: Traditional Watercolor + Hyper-Realistic Lunar Guardians) | $6.99 / animal | https://builtbyjoshstudio.com/collections/chinese-zodiac-art.html |
-| Chinese Zodiac Realms Collection | All 12 animals combined | 144 files (24 designs across 12 realms) | $10.99 bundle | https://builtbyjoshstudio.com/collections/chinese-zodiac-realms.html |
-| Western Landscapes Collection | All 12 Western signs combined | 72 files (12 oil-painted mythic realms) | $7.99 bundle | https://builtbyjoshstudio.com/collections/zodiac-landscapes.html |
-
 ## Desktop Apps — Tynkr Tools & Co
 
 Privacy-first, local-first Windows desktop software (data stays in local files on your machine — no cloud, no accounts, no subscriptions; pay-once model through the Microsoft Store). Full documentation and suite comparison: https://tynkr.builtbyjoshstudio.com/
@@ -102,6 +89,7 @@ Privacy-first, local-first Windows desktop software (data stays in local files o
   - [Tabletop & RPG Web Tools](https://writing.builtbyjoshstudio.com/tabletop/): Free, ad-free, local-first game-night utilities (initiative tracker, dice roller, session notes, random tables, character/NPC/tavern/plot hook/loot generators, wargame score tracker).
 - **Cooking (`cooking.builtbyjoshstudio.com`)**:
   - [Cooking Hub](https://cooking.builtbyjoshstudio.com/) & [Kitchen Videos](https://cooking.builtbyjoshstudio.com/videos/): *Nước Mắm: Simple Vietnamese Home Cooking* cookbook by Josh Tran ($3.49 direct digital / $7.99 paperback) and Josh & Jordan's Kitchen on YouTube — no-talking videos filmed as tight method cuts and minimally cut full-process sessions at normal speed (Josh covers savory home cooking and Vietnamese staples; Jordan covers baking, breads, and pastries).
+  - [Kitchen Reference Prints | Josh & Jordan's Kitchen](https://cooking.builtbyjoshstudio.com/prints/): Printable kitchen reference charts, $6.99 each as instant downloads on Etsy — every download includes 3 colorways, 4 frame ratios and a Print & Framing Guide PDF.
   - [Kitchen & Cooking Web Tools](https://cooking.builtbyjoshstudio.com/tools/): Free, ad-free, local-first kitchen calculators (scaling, dough hydration, brine ratios, thawing, pan swap, nutrition, roast timing, cost per serving).
 - **Money & Business (`tools.builtbyjoshstudio.com`)**:
   - [Money & Business Web Tools](https://tools.builtbyjoshstudio.com/money/): Free, ad-free, local-first personal finance and small-business calculators (50/30/20 budget, debt payoff, compound interest, emergency fund, freelance rate, home affordability, invoice generator, loan payment, profit margin, quarterly tax, savings goal, take-home pay).
@@ -121,3 +109,13 @@ Privacy-first, local-first Windows desktop software (data stays in local files o
 ## Contact
 
 - Email: `support@builtbyjoshstudio.com` (direct founder support)
+
+## Archived Art Collections
+
+The studio's archived zodiac digital art catalog stays live and purchasable at https://builtbyjoshstudio.com/collections/ — instant-download 300 DPI PNG + JPG files (1:1, 4:5, 2:3 print ratios) with personal use + limited POD up to 100 prints per design.
+
+- [Western Zodiac Signs](https://builtbyjoshstudio.com/collections/aries-zodiac-art.html): one bundle per sign, $10.99 / sign
+- [Western Realms](https://builtbyjoshstudio.com/collections/aries-zodiac-realms.html): one bundle per sign, $7.99 / sign
+- [Chinese Zodiac Lunar Guardians](https://builtbyjoshstudio.com/collections/chinese-zodiac-art.html): one bundle per animal, $6.99 / animal
+- [Chinese Zodiac Realms Collection](https://builtbyjoshstudio.com/collections/chinese-zodiac-realms.html): all 12 animals in one bundle, $10.99
+- [Western Landscapes Collection](https://builtbyjoshstudio.com/collections/zodiac-landscapes.html): all 12 Western signs in one bundle, $7.99

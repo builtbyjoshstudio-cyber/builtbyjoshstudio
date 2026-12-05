@@ -1,13 +1,13 @@
 # Built by Josh Studio
 
-> Creative & technical studio in Kansas — built from the ground up by one person (Josh): Tynkr Tools & Co Notion OS templates, Excel + Google Sheets workbooks, The Guided Series print planners, Tynkr local-first Windows desktop apps, zodiac digital art print bundles, J.S. Warden fiction, the Nước Mắm cookbook, Josh & Jordan's Kitchen videos, and free browser utilities.
+> Creative & technical studio in Kansas — built from the ground up by one person (Josh). builtbyjoshstudio.com is the studio hub: Tynkr Tools & Co Notion OS templates, Excel + Google Sheets workbooks, The Guided Series print planners, and the studio blog. The wider studio adds Tynkr local-first Windows desktop apps, free browser utilities, J.S. Warden fiction, the Nước Mắm cookbook, and Josh & Jordan's Kitchen videos and Kitchen Reference Prints.
 
 ## About & Authority
 
 - **Legal entity**: Built by Josh Studio LLC, a Kansas limited liability company (Kansas Business ID 10076138), formed in 2026; studio began in 2025.
 - **Founder**: Josh — solo developer, author, designer, and support contact across all studio lines. `support@builtbyjoshstudio.com` is answered directly by the founder.
 - **Studio network (five canonical sites)**:
-  - Root commerce, templates, planners, zodiac art & blog: https://builtbyjoshstudio.com/
+  - Studio hub — Notion templates, workbooks, Guided Planners & studio blog: https://builtbyjoshstudio.com/
   - Desktop apps (Tynkr Tools & Co): https://tynkr.builtbyjoshstudio.com/ (index: https://tynkr.builtbyjoshstudio.com/llms.txt)
   - Cooking, recipes, cookbook & kitchen tools: https://cooking.builtbyjoshstudio.com/ (index: https://cooking.builtbyjoshstudio.com/llms.txt)
   - Money & business browser tools: https://tools.builtbyjoshstudio.com/money/ (index: https://tools.builtbyjoshstudio.com/llms.txt)
@@ -17,7 +17,6 @@
   - [Home](https://builtbyjoshstudio.com/)
   - [Products Hub](https://builtbyjoshstudio.com/products/)
   - [Guided Planners Hub](https://builtbyjoshstudio.com/planners/)
-  - [Zodiac Art Collections](https://builtbyjoshstudio.com/collections/)
   - [Free Lite Versions & Tools](https://builtbyjoshstudio.com/free/)
   - [Studio Blog](https://builtbyjoshstudio.com/blog.html) · [RSS](https://builtbyjoshstudio.com/feed.xml)
   - [Resources](https://builtbyjoshstudio.com/resources/)
@@ -73,18 +72,6 @@ Undated 8.5 × 11 inch paperbacks printed on demand by Amazon, with printable $7
 | The Guided Savings Planner | 98 | $12.99 | $7.99 | https://builtbyjoshstudio.com/planners/guided-savings-planner.html |
 | The Guided Wedding Planner | 97 | $12.99 | $7.99 | https://builtbyjoshstudio.com/planners/guided-wedding-planner.html |
 
-### Zodiac Art — Digital Print Bundles (Built by Josh Studio)
-
-Instant-download 300 DPI PNG + JPG files (1:1, 4:5, 2:3 print ratios, up to 6000 × 9000 px, sRGB) with personal use + limited POD up to 100 prints per design.
-
-| Collection Line | Scope | Files | Price | Entry Page |
-|---|---|---|---|---|
-| Western Zodiac Sign Bundles | 12 individual signs (Aries–Pisces) | 144 files / sign (24 designs, 14 styles) | $10.99 / sign | https://builtbyjoshstudio.com/collections/aries-zodiac-art.html |
-| Western Realms Bundles | 12 individual signs (Aries–Pisces) | 48 files / sign (4 realms × 2 variants) | $7.99 / sign | https://builtbyjoshstudio.com/collections/aries-zodiac-realms.html |
-| Chinese Zodiac Lunar Guardians | 12 individual animals (Rat–Pig) | 48 files / animal (8 designs: Traditional Watercolor + Hyper-Realistic Lunar Guardians) | $6.99 / animal | https://builtbyjoshstudio.com/collections/chinese-zodiac-art.html |
-| Chinese Zodiac Realms Collection | All 12 animals combined | 144 files (24 designs across 12 realms) | $10.99 bundle | https://builtbyjoshstudio.com/collections/chinese-zodiac-realms.html |
-| Western Landscapes Collection | All 12 Western signs combined | 72 files (12 oil-painted mythic realms) | $7.99 bundle | https://builtbyjoshstudio.com/collections/zodiac-landscapes.html |
-
 ## Desktop Apps — Tynkr Tools & Co
 
 Privacy-first, local-first Windows desktop software (data stays in local files on your machine — no cloud, no accounts, no subscriptions; pay-once model through the Microsoft Store). Full documentation and suite comparison: https://tynkr.builtbyjoshstudio.com/
@@ -102,6 +89,7 @@ Privacy-first, local-first Windows desktop software (data stays in local files o
   - [Tabletop & RPG Web Tools](https://writing.builtbyjoshstudio.com/tabletop/): Free, ad-free, local-first game-night utilities (initiative tracker, dice roller, session notes, random tables, character/NPC/tavern/plot hook/loot generators, wargame score tracker).
 - **Cooking (`cooking.builtbyjoshstudio.com`)**:
   - [Cooking Hub](https://cooking.builtbyjoshstudio.com/) & [Kitchen Videos](https://cooking.builtbyjoshstudio.com/videos/): *Nước Mắm: Simple Vietnamese Home Cooking* cookbook by Josh Tran ($3.49 direct digital / $7.99 paperback) and Josh & Jordan's Kitchen on YouTube — no-talking videos filmed as tight method cuts and minimally cut full-process sessions at normal speed (Josh covers savory home cooking and Vietnamese staples; Jordan covers baking, breads, and pastries).
+  - [Kitchen Reference Prints | Josh & Jordan's Kitchen](https://cooking.builtbyjoshstudio.com/prints/): Printable kitchen reference charts, $6.99 each as instant downloads on Etsy — every download includes 3 colorways, 4 frame ratios and a Print & Framing Guide PDF.
   - [Kitchen & Cooking Web Tools](https://cooking.builtbyjoshstudio.com/tools/): Free, ad-free, local-first kitchen calculators (scaling, dough hydration, brine ratios, thawing, pan swap, nutrition, roast timing, cost per serving).
 - **Money & Business (`tools.builtbyjoshstudio.com`)**:
   - [Money & Business Web Tools](https://tools.builtbyjoshstudio.com/money/): Free, ad-free, local-first personal finance and small-business calculators (50/30/20 budget, debt payoff, compound interest, emergency fund, freelance rate, home affordability, invoice generator, loan payment, profit margin, quarterly tax, savings goal, take-home pay).
@@ -319,318 +307,6 @@ SKU: tynkr-home-buying-os-lite
 Price: $0 USD (free starter edition; Coming soon)
 Category: Notion Template
 What it is: Free starter Notion homebuying tracker — includes the full 10-category / 50-point Homes Scorecard, all 36 pre-loaded Timeline & Tasks steps across 6 phases, and the complete Start Here field guide (Touring Checklist, 28/36 Affordability Guide, Mortgage Quote Decoder, and Homebuying Jargon Glossary) with 4 sample homes. Includes a 35% off upgrade discount inside toward Home Buying OS ($19.99).
-
-### Aries Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/aries-zodiac-art.html
-SKU: bbj-aries-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Aries Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Aries designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Taurus Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/taurus-zodiac-art.html
-SKU: bbj-taurus-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Taurus Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Taurus designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Gemini Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/gemini-zodiac-art.html
-SKU: bbj-gemini-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Gemini Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Gemini designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Cancer Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/cancer-zodiac-art.html
-SKU: bbj-cancer-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Cancer Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Cancer designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Libra Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/libra-zodiac-art.html
-SKU: bbj-libra-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Libra Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Libra designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Leo Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/leo-zodiac-art.html
-SKU: bbj-leo-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Leo Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Leo designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Virgo Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/virgo-zodiac-art.html
-SKU: bbj-virgo-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Virgo Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Virgo designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Scorpio Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/scorpio-zodiac-art.html
-SKU: bbj-scorpio-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Scorpio Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Scorpio designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Sagittarius Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/sagittarius-zodiac-art.html
-SKU: bbj-sagittarius-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Sagittarius Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Sagittarius designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Aquarius Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/aquarius-zodiac-art.html
-SKU: bbj-aquarius-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Aquarius Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Aquarius designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Pisces Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/pisces-zodiac-art.html
-SKU: bbj-pisces-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Pisces Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Pisces designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Capricorn Zodiac Art Bundle — 144 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/capricorn-zodiac-art.html
-SKU: bbj-capricorn-zodiac-art
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Signs
-What it is: The Capricorn Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Capricorn designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Year of the Rat Chinese Zodiac Art Print
-URL: https://builtbyjoshstudio.com/collections/chinese-zodiac-art.html
-SKU: bbj-rat-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art Print
-What it is: Clever, resourceful, and quick-witted. The Rat as a sharp-eyed sentinel in shadow and silver.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Rat Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/rat-chinese-zodiac-art.html
-SKU: bbj-rat-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Rat Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Rat designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Ox Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/ox-chinese-zodiac-art.html
-SKU: bbj-ox-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Ox Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Ox designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Tiger Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/tiger-chinese-zodiac-art.html
-SKU: bbj-tiger-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Tiger Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Tiger designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Rabbit Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/rabbit-chinese-zodiac-art.html
-SKU: bbj-rabbit-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Rabbit Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Rabbit designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Dragon Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/dragon-chinese-zodiac-art.html
-SKU: bbj-dragon-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Dragon Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Dragon designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Snake Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/snake-chinese-zodiac-art.html
-SKU: bbj-snake-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Snake Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Snake designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Horse Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/horse-chinese-zodiac-art.html
-SKU: bbj-horse-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Horse Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Horse designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Goat Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/goat-chinese-zodiac-art.html
-SKU: bbj-goat-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Goat Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Goat designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Monkey Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/monkey-chinese-zodiac-art.html
-SKU: bbj-monkey-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Monkey Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Monkey designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Rooster Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/rooster-chinese-zodiac-art.html
-SKU: bbj-rooster-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Rooster Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Rooster designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Dog Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/dog-chinese-zodiac-art.html
-SKU: bbj-dog-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Dog Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Dog designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Pig Chinese Zodiac Art Bundle — 48 Print-Ready Files
-URL: https://builtbyjoshstudio.com/collections/pig-chinese-zodiac-art.html
-SKU: bbj-pig-chinese-zodiac-art
-Price: $6.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Signs
-What it is: The Pig Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Pig designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Chinese Zodiac Realms Bundle — All 12 Animals in One Collection
-URL: https://builtbyjoshstudio.com/collections/chinese-zodiac-realms.html
-SKU: bbj-chinese-zodiac-realms
-Price: $10.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Chinese Realms
-What it is: The Chinese Zodiac Realms Bundle contains 144 print-ready digital files covering all 12 Chinese zodiac animals — Rat through Pig — each rendered as a landscape-style Realm. 12 named Realms with 2 numbered variants each (24 designs total). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Western Landscapes Bundle — 12 Mythic Realms in One Collection
-URL: https://builtbyjoshstudio.com/collections/zodiac-landscapes.html
-SKU: bbj-zodiac-landscapes
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Landscapes
-What it is: The Western Landscapes Bundle contains 72 print-ready digital files covering all 12 Western zodiac signs — Aries through Pisces — each rendered as an oil-painted mythic landscape. 12 unique landscape designs, each in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Aries Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/aries-zodiac-realms.html
-SKU: bbj-aries-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Aries Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Aries Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Taurus Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/taurus-zodiac-realms.html
-SKU: bbj-taurus-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Taurus Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Taurus Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Gemini Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/gemini-zodiac-realms.html
-SKU: bbj-gemini-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Gemini Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Gemini Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Cancer Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/cancer-zodiac-realms.html
-SKU: bbj-cancer-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Cancer Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Cancer Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Leo Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/leo-zodiac-realms.html
-SKU: bbj-leo-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Leo Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Leo Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Virgo Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/virgo-zodiac-realms.html
-SKU: bbj-virgo-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Virgo Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Virgo Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Libra Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/libra-zodiac-realms.html
-SKU: bbj-libra-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Libra Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Libra Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Scorpio Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/scorpio-zodiac-realms.html
-SKU: bbj-scorpio-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Scorpio Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Scorpio Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Sagittarius Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/sagittarius-zodiac-realms.html
-SKU: bbj-sagittarius-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Sagittarius Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Sagittarius Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Capricorn Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/capricorn-zodiac-realms.html
-SKU: bbj-capricorn-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Capricorn Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Capricorn Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Aquarius Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/aquarius-zodiac-realms.html
-SKU: bbj-aquarius-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Aquarius Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Aquarius Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
-
-### Pisces Western Realms Bundle — 48 Print-Ready Landscape Files
-URL: https://builtbyjoshstudio.com/collections/pisces-zodiac-realms.html
-SKU: bbj-pisces-zodiac-realms
-Price: $7.99 USD (one-time; instant download)
-Category: Digital Art / Zodiac Art / Western Realms
-What it is: The Pisces Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Pisces Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
-Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
 
 ### Nước Mắm (book)
 URL: https://cooking.builtbyjoshstudio.com/cookbook/
@@ -972,24 +648,6 @@ A: Yes. A 35% off upgrade discount is included inside the template toward the fu
 Q: Is sample data included?
 A: Yes. Four sample homes and all 36 pre-loaded homebuying tasks are ready right away, with a one-view cleanup option to clear sample homes cleanly when you start touring.
 
-### FAQ — Chinese zodiac art — all 12 animals (https://builtbyjoshstudio.com/collections/chinese-zodiac-art.html)
-Q: Where can I buy Chinese zodiac art prints online?
-A: The full Chinese zodiac art print collection is available to buy direct on this site. All 12 animals are available as instant digital download bundles — you check out securely on builtbyjoshstudio.com, download the high-resolution files immediately, and print them at home or at a local print shop. No physical product is shipped.
-Q: What Chinese zodiac animal am I?
-A: Your Chinese zodiac animal is determined by your birth year. The 12-year cycle is Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog, and Pig. For example, if you were born in 1988 or 2000 you're a Dragon; if born in 1990 or 2002 you're a Horse. Note that the Chinese zodiac year starts at Lunar New Year (late January or February), so if you were born in January or early February, your animal may be from the previous year.
-Q: What art style is the Chinese zodiac collection?
-A: Every animal bundle in the Chinese zodiac collection pairs two complementary styles: Traditional Watercolor (4 expressive brush-and-ink designs honoring classical Eastern motifs) and Hyper-Realistic Lunar Guardians (4 dramatic, armor-lit mythic guardian portraits). Both styles remain consistent across all 12 animals so multiple bundles display cleanly as a set.
-Q: Is Chinese zodiac art a good Lunar New Year gift?
-A: Yes. Gifting art of someone's Chinese zodiac animal for Lunar New Year, a birthday, or a new baby's room is personal and culturally meaningful. You can print and frame any size from the digital bundle before gifting, or pair multiple family members' signs together.
-Q: How many prints are in each Chinese zodiac bundle?
-A: Each $6.99 animal bundle contains 8 original designs (4 Traditional Watercolor + 4 Hyper-Realistic Lunar Guardians). Every design ships in three print aspect ratios (1:1 square, 4:5 portrait, 2:3 portrait) and both PNG and JPG formats at 300 DPI — 48 print-ready files total.
-Q: Can I use these Chinese zodiac prints commercially or resell them?
-A: Yes — within limits. Every bundle includes personal-use printing rights plus commercial print-on-demand rights for up to 100 physical prints per individual design across all formats, vendors, and channels combined. Reselling or redistributing the digital files themselves is not permitted. Contact support@builtbyjoshstudio.com for extended commercial licensing.
-Q: Do you have Western zodiac art in addition to Chinese zodiac?
-A: Yes. Built by Josh Studio publishes 12 Western zodiac sign bundles (144 print-ready files across 24 designs in 14 distinct art styles), 12 Western Realms bundles, a 12-sign Western Landscapes collection, and a 12-animal Chinese Realms collection — all available directly on builtbyjoshstudio.com.
-Q: Which Chinese zodiac years belong to each animal?
-A: The Chinese zodiac repeats every 12 years from Rat through Pig, changing at Lunar New Year in late January or February. For example, Snake years include 1965, 1977, 1989, 2001, 2013, and 2025, while Horse years include 1966, 1978, 1990, 2002, 2014, and 2026. Check the birth-year list on any animal card above to jump straight to that bundle.
-
 ### FAQ — Notion Templates & Budget Spreadsheets Hub (https://builtbyjoshstudio.com/products/)
 Q: Do I need a paid Notion account for the Notion OS templates?
 A: No. All Creator OS templates and Home Buying OS work on a free Notion plan. Duplicate a template into your workspace and use it right away with no subscription required.
@@ -1010,16 +668,6 @@ A: The Guided Budget Planner (150 pages) is listed at $14.99 in paperback on Ama
 Q: Do the print workbooks pair with Tynkr digital spreadsheets?
 A: Yes. The Guided Budget Planner is the print companion to the Ultimate Budget Workbook, and The Guided Home Buying Workbook is the print companion to the Home Buying & Mortgage Workbook.
 
-### FAQ — Zodiac Art Collections Hub (https://builtbyjoshstudio.com/collections/)
-Q: What file formats and resolutions are included in each zodiac art bundle?
-A: Every bundle includes 300 DPI PNG and JPG files in sRGB color profile across 1:1, 4:5, and 2:3 frame aspect ratios, sized up to 6000 × 9000 px for crisp home or print-shop output.
-Q: What is the difference between Western Zodiac Sign Bundles and Western Realms Bundles?
-A: Western Zodiac Sign Bundles ($10.99 per sign) deliver 144 files across 24 portrait and emblematic designs in 14 art styles. Western Realms Bundles ($7.99 per sign) deliver 48 files focused on 4 mythic landscape realms in 2 variants.
-Q: Are full 12-sign or 12-animal all-in-one sets available?
-A: Yes. Chinese Zodiac Realms ($10.99) collects all 12 animals in 144 files, and Western Landscapes ($7.99) collects all 12 Western signs across 12 oil-painted realms in 72 files.
-Q: What usage license comes with the digital zodiac bundles?
-A: All zodiac digital bundles on builtbyjoshstudio.com include personal-use printing rights plus limited print-on-demand commercial usage up to 100 physical prints per design; no digital file redistribution is permitted.
-
 ### FAQ — Free Lite Versions & Web Tools Hub (https://builtbyjoshstudio.com/free/)
 Q: Why do the Lite templates use a $0 checkout while browser tools require no signup?
 A: Lite templates and workbooks use a $0 email checkout so Lemon Squeezy can deliver your Notion duplicate link or Excel and Google Sheets files immediately. The free browser tools run locally in your browser with no signup or account.
@@ -1029,3 +677,355 @@ Q: Does downloading a free Lite edition include an upgrade discount?
 A: Yes. Every Lite download includes a 35% upgrade discount inside the delivered template or workbook files, applicable toward the corresponding full paid version.
 Q: Do the free browser tools track or upload what I type?
 A: No. Every kitchen, money, and tabletop utility across the Built by Josh Studio subdomains runs client-side in your browser, is completely ad-free, and never requires an account.
+
+## Archived Art Collections
+
+The studio's archived zodiac digital art catalog stays live and purchasable at https://builtbyjoshstudio.com/collections/ — instant-download 300 DPI PNG + JPG files (1:1, 4:5, 2:3 print ratios) with personal use + limited POD up to 100 prints per design.
+
+- [Western Zodiac Signs](https://builtbyjoshstudio.com/collections/aries-zodiac-art.html): one bundle per sign, $10.99 / sign
+- [Western Realms](https://builtbyjoshstudio.com/collections/aries-zodiac-realms.html): one bundle per sign, $7.99 / sign
+- [Chinese Zodiac Lunar Guardians](https://builtbyjoshstudio.com/collections/chinese-zodiac-art.html): one bundle per animal, $6.99 / animal
+- [Chinese Zodiac Realms Collection](https://builtbyjoshstudio.com/collections/chinese-zodiac-realms.html): all 12 animals in one bundle, $10.99
+- [Western Landscapes Collection](https://builtbyjoshstudio.com/collections/zodiac-landscapes.html): all 12 Western signs in one bundle, $7.99
+
+Fact sheets and visible FAQs for the archived collections follow.
+
+### Aries Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/aries-zodiac-art.html
+SKU: bbj-aries-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Aries Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Aries designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Taurus Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/taurus-zodiac-art.html
+SKU: bbj-taurus-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Taurus Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Taurus designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Gemini Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/gemini-zodiac-art.html
+SKU: bbj-gemini-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Gemini Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Gemini designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Cancer Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/cancer-zodiac-art.html
+SKU: bbj-cancer-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Cancer Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Cancer designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Libra Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/libra-zodiac-art.html
+SKU: bbj-libra-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Libra Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Libra designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Leo Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/leo-zodiac-art.html
+SKU: bbj-leo-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Leo Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Leo designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Virgo Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/virgo-zodiac-art.html
+SKU: bbj-virgo-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Virgo Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Virgo designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Scorpio Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/scorpio-zodiac-art.html
+SKU: bbj-scorpio-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Scorpio Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Scorpio designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Sagittarius Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/sagittarius-zodiac-art.html
+SKU: bbj-sagittarius-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Sagittarius Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Sagittarius designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Aquarius Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/aquarius-zodiac-art.html
+SKU: bbj-aquarius-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Aquarius Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Aquarius designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Pisces Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/pisces-zodiac-art.html
+SKU: bbj-pisces-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Pisces Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Pisces designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Capricorn Zodiac Art Bundle — 144 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/capricorn-zodiac-art.html
+SKU: bbj-capricorn-zodiac-art
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Signs
+What it is: The Capricorn Zodiac Art Bundle contains 144 print-ready digital files covering 24 original Capricorn designs across 14 art-style series — Anime, Celestial Animals, Halloween, Halloween Horrors, Hyper Realistic, Mythic Guardians, Punk, Punk Oil, Silhouette Aspects, Silhouettes, Silhouettes Fantasy, Vintage Posters, Watercolor 1, Watercolor 2. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Year of the Rat Chinese Zodiac Art Print
+URL: https://builtbyjoshstudio.com/collections/chinese-zodiac-art.html
+SKU: bbj-rat-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art Print
+What it is: Clever, resourceful, and quick-witted. The Rat as a sharp-eyed sentinel in shadow and silver.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Rat Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/rat-chinese-zodiac-art.html
+SKU: bbj-rat-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Rat Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Rat designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Ox Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/ox-chinese-zodiac-art.html
+SKU: bbj-ox-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Ox Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Ox designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Tiger Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/tiger-chinese-zodiac-art.html
+SKU: bbj-tiger-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Tiger Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Tiger designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Rabbit Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/rabbit-chinese-zodiac-art.html
+SKU: bbj-rabbit-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Rabbit Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Rabbit designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Dragon Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/dragon-chinese-zodiac-art.html
+SKU: bbj-dragon-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Dragon Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Dragon designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Snake Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/snake-chinese-zodiac-art.html
+SKU: bbj-snake-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Snake Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Snake designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Horse Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/horse-chinese-zodiac-art.html
+SKU: bbj-horse-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Horse Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Horse designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Goat Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/goat-chinese-zodiac-art.html
+SKU: bbj-goat-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Goat Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Goat designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Monkey Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/monkey-chinese-zodiac-art.html
+SKU: bbj-monkey-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Monkey Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Monkey designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Rooster Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/rooster-chinese-zodiac-art.html
+SKU: bbj-rooster-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Rooster Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Rooster designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Dog Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/dog-chinese-zodiac-art.html
+SKU: bbj-dog-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Dog Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Dog designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Pig Chinese Zodiac Art Bundle — 48 Print-Ready Files
+URL: https://builtbyjoshstudio.com/collections/pig-chinese-zodiac-art.html
+SKU: bbj-pig-chinese-zodiac-art
+Price: $6.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Signs
+What it is: The Pig Chinese Zodiac Art Bundle contains 48 print-ready digital files covering 8 original Pig designs across 2 art-style series — Traditional Watercolor (4 expressive brush-and-ink designs) and Hyper-Realistic Lunar Guardians (4 cinematic mythic guardian portraits). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Chinese Zodiac Realms Bundle — All 12 Animals in One Collection
+URL: https://builtbyjoshstudio.com/collections/chinese-zodiac-realms.html
+SKU: bbj-chinese-zodiac-realms
+Price: $10.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Chinese Realms
+What it is: The Chinese Zodiac Realms Bundle contains 144 print-ready digital files covering all 12 Chinese zodiac animals — Rat through Pig — each rendered as a landscape-style Realm. 12 named Realms with 2 numbered variants each (24 designs total). Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Western Landscapes Bundle — 12 Mythic Realms in One Collection
+URL: https://builtbyjoshstudio.com/collections/zodiac-landscapes.html
+SKU: bbj-zodiac-landscapes
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Landscapes
+What it is: The Western Landscapes Bundle contains 72 print-ready digital files covering all 12 Western zodiac signs — Aries through Pisces — each rendered as an oil-painted mythic landscape. 12 unique landscape designs, each in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Aries Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/aries-zodiac-realms.html
+SKU: bbj-aries-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Aries Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Aries Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Taurus Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/taurus-zodiac-realms.html
+SKU: bbj-taurus-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Taurus Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Taurus Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Gemini Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/gemini-zodiac-realms.html
+SKU: bbj-gemini-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Gemini Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Gemini Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Cancer Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/cancer-zodiac-realms.html
+SKU: bbj-cancer-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Cancer Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Cancer Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Leo Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/leo-zodiac-realms.html
+SKU: bbj-leo-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Leo Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Leo Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Virgo Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/virgo-zodiac-realms.html
+SKU: bbj-virgo-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Virgo Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Virgo Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Libra Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/libra-zodiac-realms.html
+SKU: bbj-libra-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Libra Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Libra Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Scorpio Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/scorpio-zodiac-realms.html
+SKU: bbj-scorpio-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Scorpio Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Scorpio Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Sagittarius Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/sagittarius-zodiac-realms.html
+SKU: bbj-sagittarius-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Sagittarius Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Sagittarius Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Capricorn Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/capricorn-zodiac-realms.html
+SKU: bbj-capricorn-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Capricorn Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Capricorn Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Aquarius Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/aquarius-zodiac-realms.html
+SKU: bbj-aquarius-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Aquarius Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Aquarius Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### Pisces Western Realms Bundle — 48 Print-Ready Landscape Files
+URL: https://builtbyjoshstudio.com/collections/pisces-zodiac-realms.html
+SKU: bbj-pisces-zodiac-realms
+Price: $7.99 USD (one-time; instant download)
+Category: Digital Art / Zodiac Art / Western Realms
+What it is: The Pisces Western Realms Bundle contains 48 print-ready digital files covering 4 unique landscape-style Pisces Realm designs, each with 2 numbered variants. Every design ships in three aspect ratios (1:1, 4:5, 2:3) at 300 DPI in both PNG and JPG. Licensed for personal use and print-on-demand up to 100 prints per design.
+Refunds: all sales final on digital goods; technical issues always fixed. Checkout: Lemon Squeezy.
+
+### FAQ — Chinese zodiac art — all 12 animals (https://builtbyjoshstudio.com/collections/chinese-zodiac-art.html)
+Q: Where can I buy Chinese zodiac art prints online?
+A: The full Chinese zodiac art print collection is available to buy direct on this site. All 12 animals are available as instant digital download bundles — you check out securely on builtbyjoshstudio.com, download the high-resolution files immediately, and print them at home or at a local print shop. No physical product is shipped.
+Q: What Chinese zodiac animal am I?
+A: Your Chinese zodiac animal is determined by your birth year. The 12-year cycle is Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog, and Pig. For example, if you were born in 1988 or 2000 you're a Dragon; if born in 1990 or 2002 you're a Horse. Note that the Chinese zodiac year starts at Lunar New Year (late January or February), so if you were born in January or early February, your animal may be from the previous year.
+Q: What art style is the Chinese zodiac collection?
+A: Every animal bundle in the Chinese zodiac collection pairs two complementary styles: Traditional Watercolor (4 expressive brush-and-ink designs honoring classical Eastern motifs) and Hyper-Realistic Lunar Guardians (4 dramatic, armor-lit mythic guardian portraits). Both styles remain consistent across all 12 animals so multiple bundles display cleanly as a set.
+Q: Is Chinese zodiac art a good Lunar New Year gift?
+A: Yes. Gifting art of someone's Chinese zodiac animal for Lunar New Year, a birthday, or a new baby's room is personal and culturally meaningful. You can print and frame any size from the digital bundle before gifting, or pair multiple family members' signs together.
+Q: How many prints are in each Chinese zodiac bundle?
+A: Each $6.99 animal bundle contains 8 original designs (4 Traditional Watercolor + 4 Hyper-Realistic Lunar Guardians). Every design ships in three print aspect ratios (1:1 square, 4:5 portrait, 2:3 portrait) and both PNG and JPG formats at 300 DPI — 48 print-ready files total.
+Q: Can I use these Chinese zodiac prints commercially or resell them?
+A: Yes — within limits. Every bundle includes personal-use printing rights plus commercial print-on-demand rights for up to 100 physical prints per individual design across all formats, vendors, and channels combined. Reselling or redistributing the digital files themselves is not permitted. Contact support@builtbyjoshstudio.com for extended commercial licensing.
+Q: Do you have Western zodiac art in addition to Chinese zodiac?
+A: Yes. Built by Josh Studio publishes 12 Western zodiac sign bundles (144 print-ready files across 24 designs in 14 distinct art styles), 12 Western Realms bundles, a 12-sign Western Landscapes collection, and a 12-animal Chinese Realms collection — all available directly on builtbyjoshstudio.com.
+Q: Which Chinese zodiac years belong to each animal?
+A: The Chinese zodiac repeats every 12 years from Rat through Pig, changing at Lunar New Year in late January or February. For example, Snake years include 1965, 1977, 1989, 2001, 2013, and 2025, while Horse years include 1966, 1978, 1990, 2002, 2014, and 2026. Check the birth-year list on any animal card above to jump straight to that bundle.
+
+### FAQ — Zodiac Art Collections Hub (https://builtbyjoshstudio.com/collections/)
+Q: What file formats and resolutions are included in each zodiac art bundle?
+A: Every bundle includes 300 DPI PNG and JPG files in sRGB color profile across 1:1, 4:5, and 2:3 frame aspect ratios, sized up to 6000 × 9000 px for crisp home or print-shop output.
+Q: What is the difference between Western Zodiac Sign Bundles and Western Realms Bundles?
+A: Western Zodiac Sign Bundles ($10.99 per sign) deliver 144 files across 24 portrait and emblematic designs in 14 art styles. Western Realms Bundles ($7.99 per sign) deliver 48 files focused on 4 mythic landscape realms in 2 variants.
+Q: Are full 12-sign or 12-animal all-in-one sets available?
+A: Yes. Chinese Zodiac Realms ($10.99) collects all 12 animals in 144 files, and Western Landscapes ($7.99) collects all 12 Western signs across 12 oil-painted realms in 72 files.
+Q: What usage license comes with the digital zodiac bundles?
+A: All zodiac digital bundles on builtbyjoshstudio.com include personal-use printing rights plus limited print-on-demand commercial usage up to 100 physical prints per design; no digital file redistribution is permitted.
