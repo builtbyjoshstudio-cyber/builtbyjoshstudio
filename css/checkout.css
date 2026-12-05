@@ -32,3 +32,6 @@
 
 /* --- coming soon button state (high contrast, non-clickable) -------------------- */
 .btn--soon, .btn--soon:disabled { opacity: 1; background: var(--surface-2); color: var(--ink-2); border: 1px dashed var(--line-2); box-shadow: none; cursor: default; pointer-events: none; }
+
+/* --- upgrade-code location note under buy/download CTA ------------------------- */
+.buy__note { margin: var(--space-3) 0 0; font-size: var(--text-small); line-height: 1.55; color: var(--ink-2); }
