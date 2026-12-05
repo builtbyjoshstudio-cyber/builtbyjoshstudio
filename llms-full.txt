@@ -333,6 +333,8 @@ Q: Do I get updates after I buy?
 A: The Notion and Google Sheets versions update automatically — you work from the live linked copy, so you always have the latest version at no extra cost. Excel files are a one-time download you keep.
 Q: Who is Josh?
 A: Josh is a solo creator based in Kansas. He builds every Notion template, spreadsheet, and zodiac print in the studio, and is the author of Overlayed Echoes — his debut near-future LitRPG novel — and the dark fantasy detective noir series Ebonspire Chronicles.
+Q: Where can I use my upgrade code?
+A: Here on builtbyjoshstudio.com, and on Etsy. Every template and workbook also works on Gumroad. Notion templates also work on Notion Marketplace. Your code is inside your Lite and in its quick-start guide.
 
 ### FAQ — Sinking Funds Explained: How to Budget for Expenses That Aren't Monthly (https://builtbyjoshstudio.com/blog/sinking-funds-explained.html)
 Q: What is a sinking fund in simple terms?
@@ -657,6 +659,8 @@ Q: How much does the Creator OS Full Stack save compared to buying individually?
 A: The five Creator OS templates cost $19.99 each ($99.95 total if bought separately). The Creator OS Full Stack bundle includes all five standalone workspaces for $68.99, saving $30.96.
 Q: Can I try a free version before buying?
 A: Yes. Every Tynkr Notion template and spreadsheet workbook has a $0 Lite edition on the Free Lite Versions page. Each Lite download includes a 35% upgrade discount inside its files.
+Q: Where can I use my upgrade code?
+A: Here on builtbyjoshstudio.com, and on Etsy. Every template and workbook also works on Gumroad. Notion templates also work on Notion Marketplace. Your code is inside your Lite and in its quick-start guide.
 
 ### FAQ — The Guided Series — Print Planners Hub (https://builtbyjoshstudio.com/planners/)
 Q: Are the Guided Series planners dated or undated?
@@ -677,6 +681,8 @@ Q: Does downloading a free Lite edition include an upgrade discount?
 A: Yes. Every Lite download includes a 35% upgrade discount inside the delivered template or workbook files, applicable toward the corresponding full paid version.
 Q: Do the free browser tools track or upload what I type?
 A: No. Every kitchen, money, and tabletop utility across the Built by Josh Studio subdomains runs client-side in your browser, is completely ad-free, and never requires an account.
+Q: Where can I use my upgrade code?
+A: Here on builtbyjoshstudio.com, and on Etsy. Every template and workbook also works on Gumroad. Notion templates also work on Notion Marketplace. Your code is inside your Lite and in its quick-start guide.
 
 ## Archived Art Collections
 
