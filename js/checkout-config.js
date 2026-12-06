@@ -21,6 +21,8 @@
  * Lite pricing:    $0+ pay-what-you-want; the buyer enters $0 and an email.
  * Upgrade code:    never published on the site or in this file (Josh's rule, 2026-08-19).
  *                  The code ships inside the Lite downloads.
+ * Etsy:            `etsy` = the shop's Etsy share link (tynkrtoolsandco.etsy.com/listing/...),
+ *                  shown as the "Or buy on Etsy" sidebar button and used as the no-JS fallback.
  * Tracking:        /js/ga4-events.js sends `gumroad_click` for every gumroad.com link;
  *                  the add_to_cart listener in /js/checkout.js still fires for these buttons.
  *
@@ -41,7 +43,7 @@ window.CHECKOUT_CONFIG = {
     price: 22.99,
     category: "Spreadsheet",
     gumroad: "https://tynkrtoolsco.gumroad.com/l/rpwqju",
-    etsy: "https://www.etsy.com/listing/4482518408/budget-template-workbook-bundle-excel"
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4482518408/budget-spreadsheet-bundle-excel-google"
   },
 
   "home-buying-bundle": {
@@ -49,7 +51,7 @@ window.CHECKOUT_CONFIG = {
     price: 22.99,
     category: "Spreadsheet",
     gumroad: "https://tynkrtoolsco.gumroad.com/l/czgexu",
-    etsy: "https://www.etsy.com/listing/4485295506/home-buying-mortgage-workbook-bundle"
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4485295506/home-buying-spreadsheet-bundle-excel"
   },
 
   "creator-business-os": {
@@ -57,7 +59,7 @@ window.CHECKOUT_CONFIG = {
     price: 19.99,
     category: "Notion Template",
     gumroad: "https://tynkrtoolsco.gumroad.com/l/creatorbusinessos",
-    etsy: "https://www.etsy.com/listing/4480399869/creator-business-os-notion-crm-template"
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4480399869/notion-crm-template-for-creators-o"
   },
 
   "creator-content-os": {
@@ -65,7 +67,7 @@ window.CHECKOUT_CONFIG = {
     price: 19.99,
     category: "Notion Template",
     gumroad: "https://tynkrtoolsco.gumroad.com/l/creatorcontentos",
-    etsy: "https://www.etsy.com/listing/4480397323/creator-content-os-notion-management"
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4480397323/notion-content-planner-for-creators-o"
   },
 
   "creator-finance-os": {
@@ -73,7 +75,7 @@ window.CHECKOUT_CONFIG = {
     price: 19.99,
     category: "Notion Template",
     gumroad: "https://tynkrtoolsco.gumroad.com/l/creatorfinanceos",
-    etsy: "https://www.etsy.com/listing/4480393057/notion-finance-template-creator-budget"
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4480393057/notion-finance-tracker-for-creators-o"
   },
 
   "creator-launch-os": {
@@ -81,7 +83,7 @@ window.CHECKOUT_CONFIG = {
     price: 19.99,
     category: "Notion Template",
     gumroad: "https://tynkrtoolsco.gumroad.com/l/creatorlaunchos",
-    etsy: "https://www.etsy.com/listing/4480408446/creator-launch-os-notion-template-o"
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4480408446/notion-launch-planner-for-creators-o"
   },
 
   "creator-product-os": {
@@ -89,7 +91,7 @@ window.CHECKOUT_CONFIG = {
     price: 19.99,
     category: "Notion Template",
     gumroad: "https://tynkrtoolsco.gumroad.com/l/yopmrx",
-    etsy: "https://www.etsy.com/listing/4480423266/creator-product-os-notion-template-o"
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4480423266/notion-product-manager-for-creators-o"
   },
 
   "creator-os-full-stack": {
@@ -97,14 +99,15 @@ window.CHECKOUT_CONFIG = {
     price: 68.99,
     category: "Notion Template",
     gumroad: "https://tynkrtoolsco.gumroad.com/l/ttpyrm",
-    etsy: "https://www.etsy.com/listing/4480755182/creator-os-notion-template-bundle"
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4480755182/notion-creator-bundle-5-templates-o"
   },
 
   "home-buying-os": {
     name: "Home Buying OS",
     price: 19.99,
     category: "Notion Template",
-    gumroad: "https://tynkrtoolsco.gumroad.com/l/homebuyingos"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/homebuyingos",
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4631700169/home-buying-notion-template-first-time"
   },
 
   // ============================================================
@@ -115,49 +118,56 @@ window.CHECKOUT_CONFIG = {
     name: "Ultimate Budget Workbook — Free Lite Version",
     price: 0,
     category: "Spreadsheet",
-    gumroad: "https://tynkrtoolsco.gumroad.com/l/zuozdb"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/zuozdb",
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4496212821/budget-spreadsheet-starter-o-excel"
   },
 
   "home-buying-lite": {
     name: "Home Buying & Mortgage Workbook — Free Lite Version",
     price: 0,
     category: "Spreadsheet",
-    gumroad: "https://tynkrtoolsco.gumroad.com/l/fmswoa"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/fmswoa",
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4496213903/first-time-home-buyer-budget-calculator"
   },
 
   "creator-business-os-lite": {
     name: "Creator Business OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    gumroad: "https://tynkrtoolsco.gumroad.com/l/wjyxzi"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/wjyxzi",
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4496202709/notion-crm-starter-template-o-creator"
   },
 
   "creator-content-os-lite": {
     name: "Creator Content OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    gumroad: "https://tynkrtoolsco.gumroad.com/l/zfpxzm"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/zfpxzm",
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4496212700/notion-content-planner-starter-o-creator"
   },
 
   "creator-finance-os-lite": {
     name: "Creator Finance OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    gumroad: "https://tynkrtoolsco.gumroad.com/l/epwlrm"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/epwlrm",
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4496211176/notion-content-planner-starter-o-creator"
   },
 
   "creator-launch-os-lite": {
     name: "Creator Launch OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    gumroad: "https://tynkrtoolsco.gumroad.com/l/tamuro"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/tamuro",
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4496213562/notion-launch-planner-starter-o-creator"
   },
 
   "creator-product-os-lite": {
     name: "Creator Product OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    gumroad: "https://tynkrtoolsco.gumroad.com/l/qnwfkk"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/qnwfkk",
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4496217172/notion-product-manager-starter-o-creator"
   },
 
   "creator-os-full-stack-lite": {
@@ -171,7 +181,8 @@ window.CHECKOUT_CONFIG = {
     name: "Home Buying OS — Free Lite Version",
     price: 0,
     category: "Notion Template",
-    gumroad: "https://tynkrtoolsco.gumroad.com/l/homebuyingoslite"
+    gumroad: "https://tynkrtoolsco.gumroad.com/l/homebuyingoslite",
+    etsy: "https://tynkrtoolsandco.etsy.com/listing/4631700195/home-buying-notion-template-lite-first"
   }
 
 };

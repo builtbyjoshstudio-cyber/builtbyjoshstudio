@@ -18,6 +18,7 @@
 .sidebar-lite-label { font-size: var(--text-label); font-weight: 600; letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--muted); margin-bottom: var(--space-2); }
 .sidebar-lite-cta { display: block; width: 100%; padding: 10px 16px; background: transparent; color: var(--accent); border: 1px solid var(--accent); border-radius: var(--r-s); font-weight: 600; font-size: var(--text-ui); text-align: center; text-decoration: none; transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease); }
 .sidebar-lite-cta:hover { background: var(--accent); color: var(--accent-ink); text-decoration: none; }
+.sidebar-etsy { margin: var(--space-2) 0 var(--space-1); }
 
 /* --- single-card format picker (a page that sells one bundle, not three) ------ */
 .format-picker.single { grid-template-columns: minmax(0, 1fr); max-width: 540px; }
