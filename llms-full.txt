@@ -85,7 +85,7 @@ Privacy-first, local-first Windows desktop software (data stays in local files o
 ## Writing, Cooking & Free Web Tools (Sister Subdomains)
 
 - **Writing & Tabletop (`writing.builtbyjoshstudio.com`)**:
-  - [Writing Hub](https://writing.builtbyjoshstudio.com/) & [Books Hub](https://writing.builtbyjoshstudio.com/books/): *Overlayed Echoes* (near-future LitRPG novel by J.S. Warden — Kindle $5.99 / KU, paperback $12.99, hardcover $23.99), *Ebonspire Chronicles* (dark fantasy detective noir by J.S. Warden — Kindle $7.99 / KU, paperback $14.99, hardcover $25.99), plus interactive companion fiction.
+  - [Writing Hub](https://writing.builtbyjoshstudio.com/) & [Books Hub](https://writing.builtbyjoshstudio.com/books/): *Overlayed Echoes* (near-future LitRPG novel by J.S. Warden — Kindle $5.99 / KU, paperback $12.99, hardcover $23.99), *The Ebonspire Chronicles Complete Edition* (dark fantasy detective noir combining Part One + Part Two: Blue Ruin unabridged, 50 chapters / 438 pp., published Dec 9, 2026 — DRM-free EPUB on Gumroad $5.49, Kindle $5.49 non-KU, paperback $16.99 ISBN 979-8150692787, hardcover $27.99 ISBN 979-8150698611; dedicated hub at https://writing.builtbyjoshstudio.com/books/ebonspire-chronicles/), plus interactive companion fiction.
   - [Tabletop & RPG Web Tools](https://writing.builtbyjoshstudio.com/tabletop/): Free, ad-free, local-first game-night utilities (initiative tracker, dice roller, session notes, random tables, character/NPC/tavern/plot hook/loot generators, wargame score tracker).
 - **Cooking (`cooking.builtbyjoshstudio.com`)**:
   - [Cooking Hub](https://cooking.builtbyjoshstudio.com/) & [Kitchen Videos](https://cooking.builtbyjoshstudio.com/videos/): *Nước Mắm: Simple Vietnamese Home Cooking* cookbook by Josh Tran ($3.49 direct digital / $7.99 paperback) and Josh & Jordan's Kitchen on YouTube — no-talking videos filmed as tight method cuts and minimally cut full-process sessions at normal speed (Josh covers savory home cooking and Vietnamese staples; Jordan covers baking, breads, and pastries).
@@ -130,12 +130,15 @@ Edition: EBook — $5.99 at https://www.amazon.com/dp/B0H3826V21
 Edition: Paperback — $12.99 at https://www.amazon.com/dp/B0H3826V21 (ISBN 979-8199065542)
 Edition: Hardcover — $23.99 at https://www.amazon.com/dp/B0H3826V21 (ISBN 979-8199641265)
 Amazon editions are sold and shipped by Amazon (Amazon's prices and policies apply).
-### Ebonspire Chronicles (book)
-URL: https://writing.builtbyjoshstudio.com/books/
-Edition: EBook — $7.99 at https://www.amazon.com/dp/B0H8BRT4NF
-Edition: Paperback — $14.99 at https://www.amazon.com/dp/B0H8BH8BPZ (ISBN 979-8186602613)
-Edition: Hardcover — $25.99 at https://www.amazon.com/dp/B0H8C6YPGD (ISBN 979-8186608318)
-Amazon editions are sold and shipped by Amazon (Amazon's prices and policies apply).
+### The Ebonspire Chronicles (Complete Edition) (book)
+URL: https://writing.builtbyjoshstudio.com/books/ebonspire-chronicles/
+Author: J.S. Warden (pen name of Josh)
+What it is: Unabridged 50-chapter, 438-page single-volume Complete Edition (published December 9, 2026) combining Part One (22 chapters), the interlude *The Broken Chord*, and *Part Two: Blue Ruin* (28 chapters). Dark fantasy detective noir set in Ebonspire, a vertical city carved into a dead volcano. Non-exclusive (not enrolled in Kindle Unlimited).
+Edition: DRM-Free EPUB 3 — $5.49 at https://tynkrtoolsco.gumroad.com/l/ebonspire-chronicles
+Edition: EBook (Kindle, non-KU) — $5.49 at https://www.amazon.com/dp/B0HTSHQ59N
+Edition: Paperback — $16.99 at https://www.amazon.com/dp/B0HVFK6VSJ (ISBN 979-8150692787)
+Edition: Hardcover — $27.99 at https://www.amazon.com/dp/B0HVFSC8MX (ISBN 979-8150698611)
+Amazon editions are sold and shipped by Amazon (Amazon's prices and policies apply); Gumroad sells the direct DRM-free EPUB 3.
 ### The Guided Wedding Planner (book)
 URL: https://builtbyjoshstudio.com/planners/guided-wedding-planner.html
 Author: Tynkr Tools & Co
@@ -337,7 +340,7 @@ A: Most spreadsheet products are available as an Excel version, a Google Sheets 
 Q: Do I get updates after I buy?
 A: The Notion and Google Sheets versions update automatically — you work from the live linked copy, so you always have the latest version at no extra cost. Excel files are a one-time download you keep.
 Q: Who is Josh?
-A: Josh is a solo creator based in Kansas. He builds every Notion template, spreadsheet, and zodiac print in the studio, and is the author of Overlayed Echoes — his debut near-future LitRPG novel — and the dark fantasy detective noir series Ebonspire Chronicles.
+A: Josh is a solo creator based in Kansas. He builds every Notion template, spreadsheet, and zodiac print in the studio, and is the author of Overlayed Echoes — his debut near-future LitRPG novel — and The Ebonspire Chronicles Complete Edition, an unabridged dark fantasy detective noir.
 Q: Where can I use my upgrade code?
 A: At checkout on Gumroad or Etsy. Notion templates also work on Notion Marketplace. Your code is inside your Lite and in its quick-start guide.
 
