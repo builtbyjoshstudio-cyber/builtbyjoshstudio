@@ -3,7 +3,7 @@
 # Strategy
 # --------
 #   1. Default-allow for all crawlers
-#   2. Block infrastructure paths from everyone (/cdn-cgi/, *.json)
+#   2. Block infrastructure paths from everyone (/templates/, *.json)
 #   3. Block AI TRAINING crawlers from JS/CSS plumbing (/js/, /css/)
 #      — they get the content, not the build artifacts
 #   4. Search engines and AI LIVE-RETRIEVAL crawlers keep full access
@@ -24,7 +24,6 @@
 # DEFAULT — applies to any crawler without its own block
 # ============================================================================
 User-agent: *
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
@@ -35,7 +34,6 @@ Allow: /
 
 # OpenAI training (ChatGPT)
 User-agent: GPTBot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /js/
 Disallow: /css/
@@ -44,7 +42,6 @@ Allow: /
 
 # Anthropic training (Claude) — current
 User-agent: ClaudeBot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /js/
 Disallow: /css/
@@ -53,7 +50,6 @@ Allow: /
 
 # Anthropic training (Claude) — legacy
 User-agent: anthropic-ai
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /js/
 Disallow: /css/
@@ -62,7 +58,6 @@ Allow: /
 
 # Google AI training (Gemini opt-in)
 User-agent: Google-Extended
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /js/
 Disallow: /css/
@@ -71,7 +66,6 @@ Allow: /
 
 # Apple AI training (Apple Intelligence opt-in)
 User-agent: Applebot-Extended
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /js/
 Disallow: /css/
@@ -80,7 +74,6 @@ Allow: /
 
 # Meta AI training
 User-agent: meta-externalagent
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /js/
 Disallow: /css/
@@ -89,7 +82,6 @@ Allow: /
 
 # Common Crawl — feeds many open-source training datasets
 User-agent: CCBot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /js/
 Disallow: /css/
@@ -102,49 +94,42 @@ Allow: /
 
 # OpenAI live retrieval (ChatGPT browsing)
 User-agent: ChatGPT-User
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # OpenAI live search index
 User-agent: OAI-SearchBot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # Anthropic live retrieval (legacy token, kept)
 User-agent: Claude-Web
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # Anthropic live retrieval -- user-initiated fetches (current token)
 User-agent: Claude-User
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # Anthropic search index (current token)
 User-agent: Claude-SearchBot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # Perplexity search index
 User-agent: PerplexityBot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # Perplexity live retrieval
 User-agent: Perplexity-User
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
@@ -155,48 +140,41 @@ Allow: /
 
 # Google search
 User-agent: Googlebot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # Bing search + Copilot
 User-agent: Bingbot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 User-agent: BingPreview
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # Apple search (Siri, Spotlight)
 User-agent: Applebot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # Meta link previews
 User-agent: FacebookExternalHit
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # DuckDuckGo
 User-agent: DuckDuckBot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
 
 # You.com
 User-agent: YouBot
-Disallow: /cdn-cgi/
 Disallow: /templates/
 Disallow: /*.json$
 Allow: /
