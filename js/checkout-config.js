@@ -8,12 +8,11 @@
  * Every buy button on the site uses `data-checkout="<key>"` instead of a hardcoded href.
  * /js/checkout.js reads that attribute, looks up this config, and wires the button:
  *   - If `gumroad` is set        -> links to the Gumroad product page (new tab)
- *   - Else if `ls` is a real URL -> Lemon Squeezy (overlay for paid, hosted page for $0)
  *   - Else if `etsy` exists      -> leaves the static Etsy href (paid items only)
  *   - Otherwise                  -> hides the button (lite items, not yet released)
  *
- * GUMROAD SETUP (since 2026-12; Lemon Squeezy shuts down 2027-03-31)
- * ------------------------------------------------------------------
+ * GUMROAD SETUP (since 2026-12)
+ * -----------------------------
  * Store URL:       https://tynkrtoolsco.gumroad.com/
  * Product URL:     https://tynkrtoolsco.gumroad.com/l/<slug>
  *                  The product page IS the checkout. Do not add ?embed=1.
@@ -25,9 +24,6 @@
  *                  shown as the "Or buy on Etsy" sidebar button and used as the no-JS fallback.
  * Tracking:        /js/ga4-events.js sends `gumroad_click` for every gumroad.com link;
  *                  the add_to_cart listener in /js/checkout.js still fires for these buttons.
- *
- * The zodiac collection bundles are NOT in this file: they use /js/ls-checkout-btn.js
- * and stay on Lemon Squeezy until they move.
  *
  * NEVER hardcode a checkout URL outside this file. Every change goes through here.
  */
